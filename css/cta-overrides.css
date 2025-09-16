@@ -1,0 +1,10 @@
+/* CTA layout overrides - two-column and button width */
+.cta .cta-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: var(--spacing-2xl); align-items: start; }
+.cta .cta-form-wrapper { display: flex; justify-content: center; }
+.cta .cta-form-wrapper .contact-card { margin: 0; max-width: 100%; }
+
+/* Removed unused cta-actions styles */
+
+@media (max-width: 1024px) {
+  .cta .cta-grid { grid-template-columns: 1fr; }
+}

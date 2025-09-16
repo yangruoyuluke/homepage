@@ -1,0 +1,334 @@
+/* Overrides - Center align navbar and hero title */
+
+/* Desktop: absolutely center the nav links within the pill regardless of left/right widths */
+@media (min-width: 769px) {
+  .nav-pill { position: relative; }
+  .nav-center {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    flex: 0 0 auto;
+    width: max-content;
+    justify-content: center;
+  }
+  /* 语言切换靠右，和按钮同一行 */
+  .nav-end { display: flex; align-items: center; gap: 10px; position: relative; }
+  /* Language menu (desktop) */
+  .nav-end .lang-menu { position: relative; display: inline-block; }
+  .nav-end .lang-menu .lang-toggle { 
+    display: inline-flex; 
+    align-items: center; 
+    justify-content: center; 
+    width: 44px; 
+    height: 44px; 
+    border-radius: 10px; 
+    border: none; 
+    background: transparent; 
+    color: #2563EB; 
+    cursor: pointer; 
+    font-size: 24px; 
+    transition: all 0.3s ease;
+    position: relative;
+  }
+  .nav-end .lang-menu .lang-toggle:hover { color: #1D4ED8; background: rgba(37, 99, 235, 0.08); }
+  .nav-end .lang-menu .lang-dropdown { 
+    position: absolute; 
+    right: 0; 
+    top: 52px; 
+    min-width: 180px; 
+    background: #fff; 
+    border: 1px solid rgba(0,0,0,0.08); 
+    border-radius: 10px; 
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08); 
+    padding: 6px; 
+    z-index: 10000; 
+    opacity: 0; 
+    visibility: hidden; 
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+    pointer-events: none;
+  }
+  .nav-end .lang-menu:hover .lang-dropdown,
+  .nav-end .lang-menu.open .lang-dropdown { 
+    opacity: 1; 
+    visibility: visible;
+    pointer-events: auto;
+  }
+  .nav-end .lang-menu .lang-dropdown a { display: block; padding: 10px 12px; border-radius: 8px; color: #111827; text-decoration: none; font-size: 0.92rem; }
+  .nav-end .lang-menu .lang-dropdown a:hover { background: #F3F4F6; }
+  .nav-end .lang-menu .lang-dropdown a.active { background: #EEF2FF; color: #1E40AF; font-weight: 600; }
+  
+  /* Force show dropdown on hover - override any conflicting styles */
+  .nav-end .lang-menu:hover .lang-dropdown {
+    opacity: 1 !important;
+    visibility: visible !important;
+    pointer-events: auto !important;
+    display: block !important;
+  }
+
+}
+
+/* Ensure Hero title text is centered */
+.hero-headline {
+  text-align: center;
+}
+
+/* 仅用 CSS 交换导航中 Features 与 Process 的显示顺序（桌面与移动端） */
+.nav-center { display: flex; }
+.nav-center a[href="#features"] { order: 4; }
+.nav-center a[href="#how-it-works"] { order: 5; }
+/* Mobile menu */
+.mobile-menu-content { display: flex; }
+.mobile-menu-content a[href="#features"] { order: 4; }
+.mobile-menu-content a[href="#how-it-works"] { order: 5; }
+
+/* 移动端语言下拉菜单 */
+.mobile-lang-menu { margin-top: 16px; padding-top: 10px; border-top: 1px solid rgba(0,0,0,0.08); color: var(--text-secondary, #374151); }
+.mobile-lang-menu .lang-toggle { display: inline-flex; align-items: center; justify-content: center; width: 48px; height: 48px; border-radius: 12px; border: none; background: transparent; color: #2563EB; font-size: 24px; transition: all 0.3s ease; }
+.mobile-lang-menu .lang-toggle:hover { color: #1D4ED8; background: rgba(37, 99, 235, 0.08); }
+.mobile-lang-menu .lang-dropdown { margin-top: 8px; background: #fff; border: 1px solid rgba(0,0,0,0.08); border-radius: 10px; box-shadow: 0 10px 30px rgba(0,0,0,0.08); padding: 6px; opacity: 0; visibility: hidden; transition: all 0.3s ease; }
+.mobile-lang-menu.open .lang-dropdown { opacity: 1; visibility: visible; }
+.mobile-lang-menu .lang-dropdown a { display: block; padding: 12px; border-radius: 8px; color: #111827; text-decoration: none; }
+.mobile-lang-menu .lang-dropdown a:hover { background: #F3F4F6; }
+.mobile-lang-menu .lang-dropdown a.active { background: #EEF2FF; color: #1E40AF; font-weight: 600; }
+
+/* ================= How It Works tweaks ================= */
+/* 背景改为提供的蓝色波纹图片 */
+.how-it-works {
+  background: url('../assets/images/how-it-works-background.jpg') center/cover no-repeat !important;
+  background-attachment: fixed;
+  min-height: 600px; /* Ensure section has minimum height to show background */
+}
+/* 内层容器背景透明，避免出现内嵌色块 */
+.how-it-works .section-container { background: transparent !important; border-radius: 0; }
+.how-it-works .section-header h2,
+.how-it-works .section-header p,
+.how-it-works .section-label { color: #fff; }
+/* 头部三元素整体下移100px */
+.how-it-works .section-header { position: relative; top: 50px; }
+/* 标题中的 .gradient-text 强制为纯白 */
+.how-it-works .section-header .gradient-text {
+  background: none !important;
+  -webkit-background-clip: initial !important;
+  -webkit-text-fill-color: #fff !important;
+  background-clip: initial !important;
+  color: #fff !important;
+}
+.how-it-works .section-label {
+  background: rgba(255,255,255,0.12);
+  border: 1px solid rgba(255,255,255,0.25);
+}
+.how-it-works .process-card h3 { color: #fff; font-weight: 300; }
+.how-it-works .process-card p { color: rgba(255,255,255,0.9); }
+/* Integration icons 样式 - 使用与 training-progress 相同的容器样式 */
+.how-it-works .integration-icons {
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: var(--radius-lg);
+  padding: 12px 20px;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.how-it-works .integration-icons i {
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 20px;
+}
+.how-it-works .training-progress {
+  border: 1px solid rgba(255,255,255,0.2);
+  background: rgba(255,255,255,0.08);
+}
+/* 进度条更浅的蓝色，确保在深色背景上清晰 */
+.how-it-works .training-progress .progress-bar { background: rgba(255,255,255,0.25) !important; }
+.how-it-works .training-progress .progress-fill { background: linear-gradient(90deg, #7CB8FF 0%, #A3D1FF 100%) !important; box-shadow: 0 2px 4px rgba(124,184,255,0.35) !important; }
+.how-it-works .training-progress .progress-text { color: #fff; }
+
+/* growth-chart 容器参考 training-progress 风格，图标与文字反白 */
+.how-it-works .growth-chart {
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: var(--radius-lg);
+}
+.how-it-works .growth-chart i.fas.fa-chart-line {
+  background: none !important;
+  -webkit-text-fill-color: #fff !important;
+  color: #fff !important;
+}
+.how-it-works .growth-chart .growth-text { color: #fff !important; }
+
+/* Deploy metrics 样式 - 使用与 training-progress 相同的容器样式 */
+.how-it-works .deploy-metrics {
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: var(--radius-lg);
+  padding: 12px 20px;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.how-it-works .deploy-metrics .metric-badge {
+  background: none !important;
+  color: #fff !important;
+  border: none;
+  padding: 0;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* 删除原有卡片旁的横线与圆点 */
+.how-it-works .step-connector { display: none !important; }
+.how-it-works .process-card.left::before,
+.how-it-works .process-card.right::before { content: none !important; }
+
+/* 统一中央虚线到 .process-grid::before，并隐藏旧的 .central-line */
+.how-it-works .central-line { display: none !important; }
+
+/* 2 x 4 布局、中央虚线、行中点、三角形（桌面端） */
+@media (min-width: 769px) {
+  /* 为了配合头部下移，整体流程容器上移一点保持视觉平衡（可按需调整/移除） */
+  .how-it-works .process-flow-container { position: relative; margin-top: 40px; }
+  .how-it-works .process-grid {
+    /* 间距缩短（同时用变量，便于计算行中点位置） */
+    --gap-x: 0.8rem; /* 横向间距（再次缩短） */
+    --gap-y: 0.4rem; /* 纵向间距（再次缩短） */
+    gap: var(--gap-y) var(--gap-x);
+    grid-template-columns: 1fr 1fr; /* 两列 */
+    grid-auto-rows: auto;
+    position: relative;
+  }
+  /* 中央虚线（增粗为 4px） */
+  .how-it-works .process-grid::before {
+    content: '';
+    position: absolute; top: 0; bottom: 0; left: 50%; transform: translateX(-50%);
+    width: 4px;
+    background-image: repeating-linear-gradient(
+      to bottom,
+      rgba(255,255,255,0.95) 0 14px,
+      transparent 14px 28px
+    );
+    z-index: 0;
+  }
+  /* 顶部和底部三角形（保持：上端指向下，下端指向上） */
+  .how-it-works .process-grid::after {
+    content: '';
+    position: absolute; left: 50%; transform: translateX(-50%);
+    top: -8px; width: 0; height: 0;
+    border-left: 8px solid transparent;
+    border-right: 8px solid transparent;
+    border-top: 10px solid rgba(255,255,255,0.9); /* 改为指向上 */
+    z-index: 1;
+  }
+  .how-it-works .process-flow-container { position: relative; }
+  .how-it-works .process-flow-container::after {
+    content: '';
+    position: absolute; left: 50%; transform: translateX(-50%);
+    bottom: calc(-8px + 50px); /* 向下移动 50px（相对之前 +100px） */
+    width: 0; height: 0;
+    border-left: 8px solid transparent;
+    border-right: 8px solid transparent;
+    border-bottom: 10px solid rgba(255,255,255,0.9); /* 指向下 */
+    z-index: 1;
+  }
+  /* 行中点：每张卡片在其行中点于中央线处放一个圆点（通过半个列间距偏移） */
+  /* 行中点圆点移动到中央线容器：使用额外伪元素挂载在 .process-grid 上 */
+  .how-it-works .process-grid { counter-reset: step; }
+  .how-it-works .process-grid .process-card { counter-increment: step; }
+  /* 在虚线上的圆点数字标记样式 */
+  .how-it-works .process-dot {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: #005CFF;
+    border: 4px solid #fff;
+    z-index: 3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1;
+    pointer-events: none;
+  }
+  /* 将圆点定位到中央虚线上 - 圆心与虚线精确重合 */
+  /* 第1张卡片 (Connect & Integrate) 现在在右列，圆点放左边 */
+  .how-it-works .process-card:nth-of-type(1) .process-dot { 
+    left: calc(-0.5 * var(--gap-x) - 14px); /* 14px = 半径14px (包含边框的总半径) */
+  }
+  /* 第2张卡片 (Train Your AI) 现在在左列，圆点放右边 */
+  .how-it-works .process-card:nth-of-type(2) .process-dot { 
+    right: calc(-0.5 * var(--gap-x) - 14px); /* 14px = 半径14px (包含边框的总半径) */
+  }
+  /* 第3张卡片在左列，圆点放右边 */
+  .how-it-works .process-card:nth-of-type(3) .process-dot { 
+    right: calc(-0.5 * var(--gap-x) - 14px); /* 14px = 半径14px (包含边框的总半径) */
+  }
+  /* 第4张卡片在右列，圆点放左边 */
+  .how-it-works .process-card:nth-of-type(4) .process-dot { 
+    left: calc(-0.5 * var(--gap-x) - 14px); /* 14px = 半径14px (包含边框的总半径) */
+  }
+
+  /* 将四张卡片放入目标网格：1、4、5、8 */
+  .how-it-works .process-grid .process-card { position: relative; z-index: 1; }
+  /* 调整前两张卡片顺序：将第2张（Train Your AI）放到第1行左列，将第1张（Connect & Integrate）放到第2行右列 */
+  .how-it-works .process-grid .process-card:nth-of-type(2) { grid-column: 1; grid-row: 1; }
+  .how-it-works .process-grid .process-card:nth-of-type(1) { grid-column: 2; grid-row: 2; }
+  .how-it-works .process-grid .process-card:nth-of-type(3) { grid-column: 1; grid-row: 3; }
+  .how-it-works .process-grid .process-card:nth-of-type(4) { grid-column: 2; grid-row: 4; }
+
+  /* 位置对调后，分别按所在列“向虚线侧对齐” */
+  /* 第2张卡片（Train Your AI）现在在左列：文本与组件向右（靠近中线） */
+  .how-it-works .process-grid .process-card:nth-of-type(2) {
+    text-align: right; padding-right: 3rem; padding-left: 0;
+  }
+  .how-it-works .process-grid .process-card:nth-of-type(2) .integration-icons,
+  .how-it-works .process-grid .process-card:nth-of-type(2) .deploy-metrics { justify-content: flex-end !important; }
+  .how-it-works .process-grid .process-card:nth-of-type(2) .training-progress,
+  .how-it-works .process-grid .process-card:nth-of-type(2) .growth-chart { margin-left: auto; margin-right: 0; max-width: 250px; }
+
+  /* 第1张卡片（Connect & Integrate）现在在右列：文本与组件向左（靠近中线） */
+  .how-it-works .process-grid .process-card:nth-of-type(1) {
+    text-align: left; padding-left: 3rem; padding-right: 0;
+  }
+  .how-it-works .process-grid .process-card:nth-of-type(1) .integration-icons,
+  .how-it-works .process-grid .process-card:nth-of-type(1) .deploy-metrics { justify-content: flex-start !important; }
+  .how-it-works .process-grid .process-card:nth-of-type(1) .training-progress,
+  .how-it-works .process-grid .process-card:nth-of-type(1) .growth-chart { margin-right: auto; margin-left: 0; max-width: 250px; }
+}
+
+/* CTA painting title color and spacing */
+.call-to-action .cta-title {
+  color: #000; /* 黑色 */
+  line-height: 1.0; /* 行间距稍增 */
+  text-shadow: none; /* 移除阴影 */
+}
+
+/* How It Works：最终删除卡片角标编号（隐藏 01/02/03/04） */
+.how-it-works .step-number-large {
+  display: none !important;
+}
+
+/* How It Works：标签/主标题/副标题 上移 20px（仅视觉，不影响布局流） */
+.how-it-works .section-label,
+.how-it-works .section-header h2,
+.how-it-works .section-header p {
+  position: relative;
+  top: -20px;
+}
+
+/* 删除所有卡片的鼠标悬浮动画效果 */
+.how-it-works .process-card:hover {
+  transform: none !important;
+}
+.how-it-works .process-card::before {
+  display: none !important;
+}
+.how-it-works .process-card:hover::before {
+  opacity: 0 !important;
+}

@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marsmind 文本清单（含中日翻译）</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji"; margin: 24px; color: #111827; }
+    h1 { font-size: 1.75rem; margin-bottom: 1rem; }
+    p.desc { color: #4B5563; margin-bottom: 1.25rem; }
+    .note { font-size: .875rem; color: #6B7280; margin-bottom: 1rem; }
+    table { width: 100%; border-collapse: collapse; table-layout: fixed; }
+    thead th { position: sticky; top: 0; background: #F9FAFB; z-index: 1; }
+    th, td { border: 1px solid #E5E7EB; padding: 8px 10px; vertical-align: top; }
+    th { text-align: left; font-weight: 600; font-size: 0.95rem; color: #111827; }
+    td { font-size: 0.92rem; color: #111827; }
+    .col-path { width: 26%; }
+    .col-type { width: 10%; color: #374151; }
+    .col-en { width: 24%; color: #111827; }
+    .col-zh { width: 20%; color: #111827; }
+    .col-ja { width: 20%; color: #111827; }
+    tbody tr:nth-child(odd) { background: #FBFCFE; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; font-size: .85rem; color: #374151; }
+    .small { font-size: .85rem; color: #4B5563; }
+    /* 工具栏与列宽（层级列） */
+    .toolbar { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 12px; margin: 10px 0 14px; }
+    .toolbar .btn { background: #2563EB; color: #fff; border: none; border-radius: 6px; padding: 8px 12px; cursor: pointer; font-size: 0.92rem; }
+    .toolbar .btn.secondary { background: #111827; }
+    .toolbar .btn:disabled { opacity: .6; cursor: not-allowed; }
+    .toolbar label { font-size: .9rem; color: #374151; margin-left: 6px; }
+    .toolbar .tip { font-size: .85rem; color: #6B7280; margin-left: 8px; }
+
+    /* 当表格插入层级列时，使用更合理的列宽 */
+    table.has-levels .col-l1 { width: 8%; }
+    table.has-levels .col-l2 { width: 8%; }
+    table.has-levels .col-l3 { width: 8%; }
+    table.has-levels .col-path { width: 18%; }
+    table.has-levels .col-type { width: 8%; }
+    table.has-levels .col-en { width: 18%; }
+    table.has-levels .col-zh { width: 16%; }
+    table.has-levels .col-ja { width: 16%; }
+
+    .level-cell { font-size: .85rem; color: #374151; }
+  </style>
+</head>
+<body>
+  <h1>Marsmind 文本清单（含简体中文与日语翻译）</h1>
+  <p class="desc">来源：index.html。按页面层级（Section / 子区块 / 元素）列出网站可见文本，并给出简体中文与日语对照。品牌名与专有名词保持不翻译。</p>
+  <p class="note">提示：如需导出为 CSV，可复制本表格到 Excel/Sheets；或使用下方按钮一键导出/复制。</p>
+
+  <div class="toolbar" role="group" aria-label="导出工具">
+    <button class="btn" id="btnExportCsv">导出 CSV</button>
+    <button class="btn secondary" id="btnCopyCsv">复制 CSV</button>
+    <label><input type="checkbox" id="chkHeader" checked> 包含表头</label>
+    <span class="tip">CSV 为 UTF-8（下载含 BOM，Excel 可直接打开）</span>
+  </div>
+
+  <table>
+    <thead>
+      <tr>
+        <th class="col-path">层级路径</th>
+        <th class="col-type">元素类型</th>
+        <th class="col-en">英文原文</th>
+        <th class="col-zh">简体中文</th>
+        <th class="col-ja">日本語</th>
+      </tr>
+    </thead>
+    <tbody>
+      <!-- Document Title (Head) -->
+      <tr><td>Document > head</td><td>title</td><td>Marsmind - AI-Powered Sales & Customer Service Excellence</td><td>Marsmind - AI 驱动的销售与客户服务卓越</td><td>Marsmind - AI駆動の営業・カスタマーサービスの卓越性</td></tr>
+      <!-- Navigation (Desktop) -->
+      <tr><td>Navigation > Center</td><td>link</td><td>Home</td><td>首页</td><td>ホーム</td></tr>
+      <tr><td>Navigation > Center</td><td>link</td><td>Challenges</td><td>挑战</td><td>課題</td></tr>
+      <tr><td>Navigation > Center</td><td>link</td><td>Solutions</td><td>解决方案</td><td>ソリューション</td></tr>
+      <tr><td>Navigation > Center</td><td>link</td><td>Process</td><td>流程</td><td>プロセス</td></tr>
+      <tr><td>Navigation > Center</td><td>link</td><td>Features</td><td>功能</td><td>機能</td></tr>
+      <tr><td>Navigation > End</td><td>button</td><td>Login</td><td>登录</td><td>ログイン</td></tr>
+      <tr><td>Navigation > End</td><td>button</td><td>Get Started</td><td>立即开始</td><td>今すぐ開始</td></tr>
+      <tr><td>Navigation > Brand</td><td>aria-label</td><td>MarsMind.co logo</td><td>MarsMind.co 徽标</td><td>MarsMind.co ロゴ</td></tr>
+
+      <!-- Mobile Menu -->
+      <tr><td>Mobile Menu</td><td>link</td><td>Home</td><td>首页</td><td>ホーム</td></tr>
+      <tr><td>Mobile Menu</td><td>link</td><td>Challenges</td><td>挑战</td><td>課題</td></tr>
+      <tr><td>Mobile Menu</td><td>link</td><td>Solutions</td><td>解决方案</td><td>ソリューション</td></tr>
+      <tr><td>Mobile Menu</td><td>link</td><td>Process</td><td>流程</td><td>プロセス</td></tr>
+      <tr><td>Mobile Menu</td><td>link</td><td>Features</td><td>功能</td><td>機能</td></tr>
+      <tr><td>Mobile Menu > Actions</td><td>button</td><td>Login</td><td>登录</td><td>ログイン</td></tr>
+      <tr><td>Mobile Menu > Actions</td><td>button</td><td>Get Started</td><td>立即开始</td><td>今すぐ開始</td></tr>
+      <tr><td>Mobile Menu > Brand</td><td>aria-label</td><td>MarsMind.co logo</td><td>MarsMind.co 徽标</td><td>MarsMind.co ロゴ</td></tr>
+
+      <!-- Hero -->
+      <tr><td>Hero</td><td>h1 (line 1)</td><td>Deliver Profit-Driving Customer Conversations</td><td>实现驱动利润的客户对话</td><td>利益を生む顧客対話を実現</td></tr>
+      <tr><td>Hero</td><td>h1 (line 2)</td><td>through AI Sales Assistant</td><td>借助 AI 销售助理</td><td>AIセールスアシスタントによって</td></tr>
+      <tr><td>Hero</td><td>p</td><td>AI sales assistant that works 24/7 to nurture leads and multiply your team's productivity. Give customers the concierge experience they deserve.</td><td>全天候工作的 AI 销售助理，培育线索，成倍提升团队生产力。为客户提供他们应得的礼宾级体验。</td><td>24時間365日稼働するAIセールスアシスタントがリードを育成し、チームの生産性を何倍にも高めます。お客様にふさわしいコンシェルジュ体験を提供します。</td></tr>
+      <tr><td>Hero</td><td>button</td><td>Start free trial</td><td>开始免费试用</td><td>無料トライアルを開始</td></tr>
+      <tr><td>Hero > Background Image</td><td>alt</td><td>Background</td><td>背景</td><td>背景</td></tr>
+
+      <!-- Your Challenges -->
+      <tr><td>Your Challenges (Section)</td><td>label</td><td>Your Challenges</td><td>您面临的挑战</td><td>あなたの課題</td></tr>
+      <tr><td>Your Challenges (Section)</td><td>h2</td><td>Transform your business challenges with AI-powered solutions</td><td>用 AI 驱动的解决方案，化解业务难题</td><td>AIを活用したソリューションでビジネス課題を解決</td></tr>
+      <tr><td>Your Challenges (Section)</td><td>p</td><td>Click on any challenge to see how Marsmind solves it</td><td>点击任一挑战，查看 Marsmind 如何解决</td><td>任意の課題をクリックすると、Marsmind の解決方法が表示されます。</td></tr>
+      <tr><td>Your Challenges > Left Column</td><td>h3</td><td>Your Challenges</td><td>您面临的挑战</td><td>あなたの課題</td></tr>
+      <tr><td>Your Challenges > Card: Support Costs</td><td>h4</td><td>Support costs crushing margins</td><td>客服成本压垮利润率</td><td>サポートコストが利益率を圧迫</td></tr>
+      <tr><td>Your Challenges > Card: Support Costs</td><td>p</td><td>Can't afford 24/7 coverage or multilingual staff. Teams overwhelmed by repetitive questions while quality varies across shifts.</td><td>难以负担 24/7 值守或多语种人员。团队被重复问题淹没，不同班次服务质量不一。</td><td>24時間365日の対応や多言語スタッフを維持できない。チームは繰り返しの質問に追われ、シフトによって品質がばらつきます。</td></tr>
+      <tr><td>Your Challenges > Card: Knowledge Loss</td><td>h4</td><td>Knowledge walks out the door</td><td>知识随人流失</td><td>ナレッジが人とともに流出する</td></tr>
+      <tr><td>Your Challenges > Card: Knowledge Loss</td><td>p</td><td>When senior employees leave, years of expertise and client relationships disappear. New hires struggle for months to get up to speed.</td><td>资深员工离职时，多年积累的专业知识和客户关系随之消失。新员工往往需要数月才能跟上节奏。</td><td>ベテランが退職すると、長年の知見と顧客関係が失われます。新入社員は戦力化まで数カ月苦労します。</td></tr>
+      <tr><td>Your Challenges > Card: Information Chaos</td><td>h4</td><td>Information scattered everywhere</td><td>信息四处分散</td><td>情報が散在している</td></tr>
+      <tr><td>Your Challenges > Card: Information Chaos</td><td>p</td><td>Customer data fragmented across WhatsApp, emails, and computers. Critical details get lost, follow-ups missed.</td><td>客户数据分散在 WhatsApp、电子邮件和各台电脑上。关键信息丢失，跟进被遗漏。</td><td>顧客データがWhatsAppやメール、PCに分散。重要な情報が失われ、フォローアップが抜け落ちます。</td></tr>
+      <tr><td>Your Challenges > Card: Process Inefficiency</td><td>h4</td><td>Manual processes slowing growth</td><td>手工流程拖慢增长</td><td>手作業のプロセスが成長を阻害</td></tr>
+      <tr><td>Your Challenges > Card: Process Inefficiency</td><td>p</td><td>Complex workflows require constant manual oversight. Important tasks fall through cracks, responses delayed.</td><td>复杂的工作流程需要持续的人工监控。重要任务从裂缝中漏掉，响应延迟。</td><td>複雑なワークフローには常時の人手による監視が必要。重要なタスクが抜け落ち、対応が遅れます。</td></tr>
+
+      <!-- Marsmind Solutions -->
+      <tr><td>Marsmind Solutions (Right Column)</td><td>h3</td><td>Marsmind Solutions</td><td>Marsmind 解决方案</td><td>Marsmind のソリューション</td></tr>
+      <tr><td>Solutions > Support</td><td>h4</td><td>Intelligent Support Automation</td><td>智能客服自动化</td><td>インテリジェントサポート自動化</td></tr>
+      <tr><td>Solutions > Support</td><td>strong</td><td>24/7 Multilingual Support</td><td>7×24 小时多语种支持</td><td>24時間365日・多言語サポート</td></tr>
+      <tr><td>Solutions > Support</td><td>p</td><td>Always available in every language - no overtime or night shift costs</td><td>任何语言随时可用——无需加班或夜班成本</td><td>あらゆる言語で常時対応—残業・夜勤コストは不要</td></tr>
+      <tr><td>Solutions > Support</td><td>strong</td><td>Self-Learning System</td><td>自学习系统</td><td>自己学習システム</td></tr>
+      <tr><td>Solutions > Support</td><td>p</td><td>Automatically learns from your best  sales to handle common questions perfectly</td><td>从你最优秀的销售话术中自动学习，完美处理常见问题</td><td>貴社の優秀な営業手法から自動学習し、よくある質問に完璧に対応</td></tr>
+      <tr><td>Solutions > Support</td><td>strong</td><td>Smart Escalation</td><td>智能升级转接</td><td>スマートエスカレーション</td></tr>
+      <tr><td>Solutions > Support</td><td>p</td><td>Complex issues instantly routed to the right human expert</td><td>复杂问题即时转接给合适的人类专家</td><td>複雑な案件は最適な担当者へ即時に振り分け</td></tr>
+
+      <tr><td>Solutions > Knowledge</td><td>h4</td><td>Knowledge Preservation System</td><td>知识保全系统</td><td>ナレッジ保存システム</td></tr>
+      <tr><td>Solutions > Knowledge</td><td>strong</td><td>Instant Information Access</td><td>信息即时可得</td><td>瞬時の情報アクセス</td></tr>
+      <tr><td>Solutions > Knowledge</td><td>p</td><td>All customer data, contracts, and quotes centralized in one searchable location</td><td>将全部客户数据、合同与报价集中到一个可搜索的位置</td><td>顧客データ・契約・見積を一元化し、1カ所で検索可能に</td></tr>
+      <tr><td>Solutions > Knowledge</td><td>strong</td><td>Seamless Handoffs</td><td>无缝交接</td><td>シームレスな引き継ぎ</td></tr>
+      <tr><td>Solutions > Knowledge</td><td>p</td><td>Automatically list all clients, projects, and pending tasks when employees transition</td><td>员工变动时自动列出所有客户、项目与未办任务</td><td>人員異動時に顧客・案件・未完了タスクを自動一覧化</td></tr>
+      <tr><td>Solutions > Knowledge</td><td>strong</td><td>Expertise Sharing</td><td>经验共享</td><td>知見の共有</td></tr>
+      <tr><td>Solutions > Knowledge</td><td>p</td><td>Capture best practices and share them across the entire team</td><td>沉淀最佳实践并在全团队共享</td><td>ベストプラクティスを蓄積し、チーム全体で共有</td></tr>
+
+      <tr><td>Solutions > Data</td><td>h4</td><td>Unified Data Intelligence</td><td>统一数据智能</td><td>統合データインテリジェンス</td></tr>
+      <tr><td>Solutions > Data</td><td>strong</td><td>Unified Data Hub</td><td>统一数据枢纽</td><td>統合データハブ</td></tr>
+      <tr><td>Solutions > Data</td><td>p</td><td>Consolidate information from WhatsApp, email, and all other sources automatically</td><td>自动整合来自 WhatsApp、邮件及其他渠道的信息</td><td>WhatsApp・メール等あらゆる情報を自動で集約</td></tr>
+      <tr><td>Solutions > Data</td><td>strong</td><td>Intelligent Insights</td><td>智能洞察</td><td>インテリジェントインサイト</td></tr>
+      <tr><td>Solutions > Data</td><td>p</td><td>Analyze customer feedback to identify trends and opportunities</td><td>分析客户反馈，识别趋势与机会</td><td>顧客の声を分析し、トレンドと商機を特定</td></tr>
+      <tr><td>Solutions > Data</td><td>strong</td><td>Proactive Alerts</td><td>主动提醒</td><td>プロアクティブ通知</td></tr>
+      <tr><td>Solutions > Data</td><td>p</td><td>Never miss a follow-up with intelligent reminders at the right time</td><td>在恰当时机的智能提醒下，绝不漏掉任何跟进</td><td>最適なタイミングの賢いリマインダーでフォロー漏れを防止</td></tr>
+
+      <tr><td>Solutions > Process</td><td>h4</td><td>Workflow Automation Engine</td><td>工作流自动化引擎</td><td>ワークフロー自動化エンジン</td></tr>
+      <tr><td>Solutions > Process</td><td>strong</td><td>Workflow Automation</td><td>工作流自动化</td><td>ワークフロー自動化</td></tr>
+      <tr><td>Solutions > Process</td><td>p</td><td>Track every conversation and automatically trigger next steps</td><td>跟踪每一次对话并自动触发下一步</td><td>全ての会話を追跡し、次のアクションを自動実行</td></tr>
+      <tr><td>Solutions > Process</td><td>strong</td><td>Smart Reminders</td><td>智能提醒</td><td>スマートリマインダー</td></tr>
+      <tr><td>Solutions > Process</td><td>p</td><td>Automatic notifications for sales and customers at critical moments</td><td>在关键时刻自动通知销售与客户</td><td>重要なタイミングで営業と顧客に自動通知</td></tr>
+      <tr><td>Solutions > Process</td><td>strong</td><td>Report Generation</td><td>报告生成</td><td>レポート作成</td></tr>
+      <tr><td>Solutions > Process</td><td>p</td><td>Transform all interactions into actionable business intelligence</td><td>将一切互动转化为可执行的商业智能</td><td>すべてのやり取りを実行可能なビジネスインテリジェンスへ</td></tr>
+
+      <tr><td>Solutions > Actions (Support)</td><td>button</td><td>View case study</td><td>查看案例研究</td><td>導入事例を見る</td></tr>
+      <tr><td>Solutions > Actions (Knowledge)</td><td>button</td><td>View case study</td><td>查看案例研究</td><td>導入事例を見る</td></tr>
+      <tr><td>Solutions > Actions (Data)</td><td>button</td><td>View case study</td><td>查看案例研究</td><td>導入事例を見る</td></tr>
+      <tr><td>Solutions > Actions (Process)</td><td>button</td><td>View case study</td><td>查看案例研究</td><td>導入事例を見る</td></tr>
+
+      <!-- Core Solutions -->
+      <tr><td>Core Solutions (Section)</td><td>label</td><td>Core Solutions</td><td>核心方案</td><td>コアソリューション</td></tr>
+      <tr><td>Core Solutions (Section)</td><td>h2</td><td>Work smarter, not harder. Close more deals.</td><td>更聪明地工作，而非更辛苦。拿下更多订单。</td><td>賢く働き、がむしゃらに働かない。成約を増やしましょう。</td></tr>
+      <tr><td>Core Solutions (Section)</td><td>p</td><td>Your AI sales assistant that handles the groundwork for your sales team, multiplying your productivity.</td><td>你的 AI 销售助理为销售团队打好基础，成倍提升效率。</td><td>AIセールスアシスタントが下準備を担い、営業チームの生産性を何倍にも高めます。</td></tr>
+
+      <tr><td>Core Solutions > Card: AI Customer Service</td><td>h3</td><td>AI Customer Service</td><td>AI 客户服务</td><td>AIカスタマーサービス</td></tr>
+      <tr><td>Core Solutions > Card: AI Customer Service</td><td>p.lead</td><td>24/7 intelligent support that learns and improves</td><td>7×24 小时智能支持，持续学习与优化</td><td>学習し続ける24時間365日のインテリジェントサポート</td></tr>
+      <tr><td>Core Solutions > Card: AI Customer Service</td><td>span.value</td><td>80%</td><td>80%</td><td>80%</td></tr>
+      <tr><td>Core Solutions > Card: AI Customer Service</td><td>span.label</td><td>Query Resolution</td><td>问题解决率</td><td>問い合わせ解決率</td></tr>
+      <tr><td>Core Solutions > Card: AI Customer Service</td><td>span.value</td><td>60%</td><td>60%</td><td>60%</td></tr>
+      <tr><td>Core Solutions > Card: AI Customer Service</td><td>span.label</td><td>Cost Reduction</td><td>成本降低</td><td>コスト削減</td></tr>
+
+      <tr><td>Core Solutions > Card: Sales Intelligence</td><td>h3</td><td>Sales Intelligence</td><td>销售智能</td><td>セールスインテリジェンス</td></tr>
+      <tr><td>Core Solutions > Card: Sales Intelligence</td><td>p.lead</td><td>Boost conversions with AI-powered insights</td><td>用 AI 洞察提升转化率</td><td>AIの洞察でコンバージョンを向上</td></tr>
+      <tr><td>Core Solutions > Card: Sales Intelligence</td><td>span.value</td><td>45%</td><td>45%</td><td>45%</td></tr>
+      <tr><td>Core Solutions > Card: Sales Intelligence</td><td>span.label</td><td>More Conversions</td><td>更多转化</td><td>コンバージョン増加</td></tr>
+      <tr><td>Core Solutions > Card: Sales Intelligence</td><td>span.value</td><td>3x</td><td>3x</td><td>3x</td></tr>
+      <tr><td>Core Solutions > Card: Sales Intelligence</td><td>span.label</td><td>Faster Follow-ups</td><td>更快的跟进</td><td>フォローアップ3倍高速化</td></tr>
+
+      <tr><td>Core Solutions > Card: Knowledge Management</td><td>h3</td><td>Knowledge Management</td><td>知识管理</td><td>ナレッジマネジメント</td></tr>
+      <tr><td>Core Solutions > Card: Knowledge Management</td><td>p.lead</td><td>Never lose expertise when employees leave</td><td>员工离职也不丢失经验</td><td>退職してもノウハウを失わない</td></tr>
+      <tr><td>Core Solutions > Card: Knowledge Management</td><td>span.value</td><td>100%</td><td>100%</td><td>100%</td></tr>
+      <tr><td>Core Solutions > Card: Knowledge Management</td><td>span.label</td><td>Knowledge Retained</td><td>知识保留</td><td>ナレッジ保持</td></tr>
+      <tr><td>Core Solutions > Card: Knowledge Management</td><td>span.value</td><td>5x</td><td>5x</td><td>5x</td></tr>
+      <tr><td>Core Solutions > Card: Knowledge Management</td><td>span.label</td><td>Faster Onboarding</td><td>入职培训更快</td><td>オンボーディング5倍高速化</td></tr>
+
+      <tr><td>Core Solutions > Card: Process Automation</td><td>h3</td><td>Process Automation</td><td>流程自动化</td><td>プロセス自動化</td></tr>
+      <tr><td>Core Solutions > Card: Process Automation</td><td>p.lead</td><td>Automate workflows and focus on growth</td><td>自动化流程，把精力用于增长</td><td>ワークフローを自動化し、成長に集中</td></tr>
+      <tr><td>Core Solutions > Card: Process Automation</td><td>span.value</td><td>70%</td><td>70%</td><td>70%</td></tr>
+      <tr><td>Core Solutions > Card: Process Automation</td><td>span.label</td><td>Time Saved</td><td>时间节省</td><td>時間削減</td></tr>
+      <tr><td>Core Solutions > Card: Process Automation</td><td>span.value</td><td>Zero</td><td>零</td><td>ゼロ</td></tr>
+      <tr><td>Core Solutions > Card: Process Automation</td><td>span.label</td><td>Manual Errors</td><td>手工错误</td><td>手作業ミス</td></tr>
+
+      <tr><td>Core Solutions</td><td>footnote</td><td>*Longitudinal comparative study examining user data across 3-month baseline and post-adoption periods for MarsMind platform users</td><td>注：针对 MarsMind 平台用户，在 3 个月基线期与导入后期间进行的用户数据纵向对比研究</td><td>注：MarsMind プラットフォーム利用者を対象に、3カ月のベースライン期と導入後の期間でユーザーデータを比較した縦断研究</td></tr>
+
+      <!-- Testimonials -->
+      <tr><td>Success Stories (Section)</td><td>label</td><td>Success Stories</td><td>成功案例</td><td>導入事例</td></tr>
+      <tr><td>Success Stories (Section)</td><td>h2</td><td>Real results from real companies</td><td>真实企业，真实成果</td><td>実在企業のリアルな成果</td></tr>
+      <tr><td>Success Stories (Section)</td><td>p</td><td>See how AI sales assistants boost pipeline and conversions</td><td>了解 AI 销售助理如何提升销售线索与转化</td><td>AIセールスアシスタントが案件創出と成約率をどう高めるかをご覧ください</td></tr>
+
+      <tr><td>Testimonial 1</td><td>p.quote</td><td>"Marsmind transformed our customer service. Response time dropped from hours to seconds, and satisfaction scores jumped 45%."</td><td>“Marsmind 彻底改变了我们的客户服务。响应时间从数小时降至数秒，满意度得分提升了 45%。”</td><td>「Marsmind によってカスタマーサービスが一変しました。応答時間は数時間から数秒に短縮され、満足度スコアは45%上がりました。」</td></tr>
+      <tr><td>Testimonial 1</td><td>author</td><td>Sarah Chen</td><td>Sarah Chen</td><td>Sarah Chen</td></tr>
+      <tr><td>Testimonial 1</td><td>avatar initials</td><td>SC</td><td>SC</td><td>SC</td></tr>
+      <tr><td>Testimonial 1</td><td>title</td><td>VP Customer Success, TechCorp</td><td>客户成功副总裁，TechCorp</td><td>カスタマーサクセス担当VP、TechCorp</td></tr>
+      <tr><td>Testimonial 1</td><td>badge</td><td>45% Satisfaction Increase</td><td>满意度提升 45%</td><td>満足度が45%向上</td></tr>
+
+      <tr><td>Testimonial 2</td><td>p.quote</td><td>"60% cost reduction while improving service quality. Our AI handles 80% of queries without human intervention."</td><td>在提升服务质量的同时将成本降低了 60%。我们的 AI 无需人工介入即可处理 80% 的咨询。</td><td>サービス品質を向上させつつコストを60%削減。AIが人手を介さずに問い合わせの80%を処理します。</td></tr>
+      <tr><td>Testimonial 2</td><td>author</td><td>Michael Rodriguez</td><td>Michael Rodriguez</td><td>Michael Rodriguez</td></tr>
+      <tr><td>Testimonial 2</td><td>avatar initials</td><td>MR</td><td>MR</td><td>MR</td></tr>
+      <tr><td>Testimonial 2</td><td>title</td><td>COO, GlobalRetail Inc.</td><td>首席运营官，GlobalRetail Inc.</td><td>COO、GlobalRetail Inc.</td></tr>
+      <tr><td>Testimonial 2</td><td>badge</td><td>60% Cost Reduction</td><td>成本降低 60%</td><td>コスト60%削減</td></tr>
+
+      <!-- Call to Action (Painting) -->
+      <tr><td>Call to Action (Painting)</td><td>h2</td><td>Accelerate your sales cycle and never miss an opportunity.</td><td>加速你的销售周期，绝不错过任何机会。</td><td>営業サイクルを加速し、機会を逃さない。</td></tr>
+      <tr><td>Call to Action (Painting)</td><td>button</td><td>Start free trial</td><td>开始免费试用</td><td>無料トライアルを開始</td></tr>
+
+      <!-- Platform Features -->
+      <tr><td>Platform Features (Section)</td><td>label</td><td>Platform Features</td><td>平台功能</td><td>プラットフォーム機能</td></tr>
+      <tr><td>Platform Features (Section)</td><td>h2</td><td>Built for every enterprise scale</td><td>为各类企业规模而生</td><td>あらゆる企業規模に対応</td></tr>
+      <tr><td>Platform Features (Section)</td><td>p</td><td>Powerful, original skills refined through countless real-world challenges</td><td>源自无数真实场景打磨的强大、原创能力</td><td>無数の実運用で磨かれた強力で独自の機能群</td></tr>
+
+      <tr><td>Platform Features > Card</td><td>h3</td><td>Human-Like Dialogue</td><td>类人对话</td><td>人間らしい対話</td></tr>
+      <tr><td>Platform Features > Card</td><td>p</td><td>Engage customers with fluent, context-aware AI conversations across text, voice, and images</td><td>通过文本、语音与图像开展流畅且具上下文感知的 AI 对话</td><td>テキスト・音声・画像を横断する文脈理解型の滑らかなAI対話で顧客を惹きつける</td></tr>
+
+      <tr><td>Platform Features > Card</td><td>h3</td><td>MarsMind GenAI™</td><td>MarsMind GenAI™</td><td>MarsMind GenAI™</td></tr>
+      <tr><td>Platform Features > Card</td><td>p</td><td>MarsMind GenAI Technology System, integrating multiple large language models with AI capabilities for intelligent dialogue, data insights, and continuous learning</td><td>MarsMind GenAI 技术系统，整合多种大语言模型与 AI 能力，实现智能对话、数据洞察与持续学习</td><td>MarsMind GenAI テクノロジーシステム。複数の大規模言語モデルとAI機能を統合し、知的対話・データ洞察・継続学習を実現</td></tr>
+
+      <tr><td>Platform Features > Card</td><td>h3</td><td>Self-Audit Knowledge</td><td>自审式知识库</td><td>セルフオーディット型ナレッジ</td></tr>
+      <tr><td>Platform Features > Card</td><td>p</td><td>Keep your knowledge base fresh and relevant with automated learning and easy manual updates</td><td>通过自动学习与便捷的人工更新，保持知识库新鲜且相关</td><td>自動学習と容易な手動更新で、常に最新・適切なナレッジベースを維持</td></tr>
+
+      <tr><td>Platform Features > Card</td><td>h3</td><td>Smart Group Chat Involvement</td><td>群聊智能参与</td><td>グループチャットへのスマート介入</td></tr>
+      <tr><td>Platform Features > Card</td><td>p</td><td>Actively analyze to respond in group chats, keeping you and customer on same page</td><td>主动分析并在群聊中响应，让你与客户始终保持一致</td><td>グループチャット内で能動的に分析・応答し、常にお客様と足並みを揃える</td></tr>
+
+      <tr><td>Platform Features > Card</td><td>h3</td><td>Chatbased Analytics &amp; Dashboard</td><td>聊天驱动的分析与看板</td><td>チャット起点の分析＆ダッシュボード</td></tr>
+      <tr><td>Platform Features > Card</td><td>p</td><td>Unlock actionable business insights with auto-generated reports and smart feedback classifying</td><td>通过自动生成报告与智能反馈分类，挖掘可执行的商业洞察</td><td>自動レポートとスマートなフィードバック分類で、実行可能なビジネスインサイトを獲得</td></tr>
+
+      <tr><td>Platform Features > Card</td><td>h3</td><td>Secure &amp; Compliant Operations</td><td>安全合规的运营</td><td>セキュアでコンプライアンス対応の運用</td></tr>
+      <tr><td>Platform Features > Card</td><td>p</td><td>Protect your data with end-to-end encryption and industry-standard security practices</td><td>端到端加密与行业标准安全实践，全面保护你的数据</td><td>エンドツーエンド暗号化と業界標準のセキュリティでデータを保護</td></tr>
+
+      <tr><td>Platform Features > Card</td><td>h3</td><td>Dynamic Collaboration</td><td>动态协作</td><td>ダイナミックな協業</td></tr>
+      <tr><td>Platform Features > Card</td><td>p</td><td>Switch smoothly between AI and human agents, ensuring service quality and flexibility</td><td>在 AI 与人工坐席间平滑切换，兼顾服务质量与灵活性</td><td>AIと人の対応を滑らかに切り替え、品質と柔軟性を両立</td></tr>
+
+      <tr><td>Platform Features > Card</td><td>h3</td><td>Real-time Analytics</td><td>实时分析</td><td>リアルタイム分析</td></tr>
+      <tr><td>Platform Features > Card</td><td>p</td><td>Live dashboards, custom reports, predictive insights</td><td>实时看板、自定义报告、预测性洞察</td><td>ライブダッシュボード・カスタムレポート・予測インサイト</td></tr>
+
+      <tr><td>Platform Features > Card</td><td>h3</td><td>Easy Integration</td><td>易于集成</td><td>簡単連携</td></tr>
+      <tr><td>Platform Features > Card</td><td>p</td><td>Connect with 100+ tools via API or native integrations</td><td>通过 API 或原生集成连接 100+ 工具</td><td>APIやネイティブ連携で100以上のツールと接続</td></tr>
+
+      <tr><td>Platform Features > Dashboard Image</td><td>alt</td><td>AI operations dashboard overview</td><td>AI 运营仪表盘概览</td><td>AI運用ダッシュボードの概要</td></tr>
+      <tr><td>Platform Features</td><td>caption</td><td>Leverage analytics to enhance workflows, boost engagement, and make informed marketing decisions</td><td>利用分析优化流程、提升参与度，并做出更明智的营销决策</td><td>分析を活用して業務を改善し、エンゲージメントを高め、的確なマーケティング判断を下す</td></tr>
+
+      <!-- How It Works -->
+      <tr><td>How It Works (Section)</td><td>label</td><td>How It Works</td><td>工作原理</td><td>仕組み</td></tr>
+      <tr><td>How It Works (Section)</td><td>h2</td><td>From setup to success in days</td><td>从配置到见效只需数天</td><td>セットアップから成果まで数日で</td></tr>
+      <tr><td>How It Works (Section)</td><td>p</td><td>Launch your AI sales assistant fast—and keep improving</td><td>快速上线你的 AI 销售助理，并持续优化</td><td>AIセールスアシスタントを素早く立ち上げ、継続的に改善</td></tr>
+
+      <tr><td>How It Works > Step 01</td><td>number</td><td>01</td><td>01</td><td>01</td></tr>
+      <tr><td>How It Works > Step 01</td><td>h3</td><td>Train your AI Sales Assistant</td><td>训练你的 AI 销售助理</td><td>AIセールスアシスタントをトレーニング</td></tr>
+      <tr><td>How It Works > Step 01</td><td>p</td><td>Upload simple knowledge and let AI Sales Assistant learn your business</td><td>上传基础知识，让 AI 销售助理学习你的业务</td><td>基本知識をアップロードし、AIがあなたのビジネスを学習</td></tr>
+      <tr><td>How It Works > Step 01</td><td>badge</td><td>1-day training</td><td>为期 1 天的训练</td><td>1日間のトレーニング</td></tr>
+
+      <tr><td>How It Works > Step 02</td><td>number</td><td>02</td><td>02</td><td>02</td></tr>
+      <tr><td>How It Works > Step 02</td><td>h3</td><td>Connect &amp; Integrate</td><td>连接与集成</td><td>接続と統合</td></tr>
+      <tr><td>How It Works > Step 02</td><td>p</td><td>One click to connect your customer touchpoints and channels</td><td>一键连接你的客户触点与各类渠道</td><td>ワンクリックで顧客接点と各チャネルに接続</td></tr>
+
+      <tr><td>How It Works > Step 03</td><td>number</td><td>03</td><td>03</td><td>03</td></tr>
+      <tr><td>How It Works > Step 03</td><td>h3</td><td>Deploy &amp; Scale</td><td>部署与扩展</td><td>導入とスケール</td></tr>
+      <tr><td>How It Works > Step 03</td><td>p</td><td>Continuous improvement with real-time human-like dialogue 24/7</td><td>通过 7×24 小时的实时类人对话持续改进</td><td>24時間リアルタイムの人間らしい対話で継続的に改善</td></tr>
+      <tr><td>How It Works > Step 03</td><td>badge</td><td>Live in 24h</td><td>24 小时内上线</td><td>24時間で稼働開始</td></tr>
+      <tr><td>How It Works > Step 03</td><td>badge</td><td>No downtime</td><td>零停机</td><td>ダウンタイムなし</td></tr>
+
+      <tr><td>How It Works > Step 04</td><td>number</td><td>04</td><td>04</td><td>04</td></tr>
+      <tr><td>How It Works > Step 04</td><td>h3</td><td>Optimize &amp; Grow</td><td>优化与增长</td><td>最適化と成長</td></tr>
+      <tr><td>How It Works > Step 04</td><td>p</td><td>Go live instantly and watch all your metrics improve in one dashboard</td><td>即刻上线，在一个仪表盘中见证各项指标全面提升</td><td>すぐに本番稼働し、ひとつのダッシュボードで全指標の改善を確認</td></tr>
+      <tr><td>How It Works > Step 04</td><td>badge</td><td>Continuous Growth</td><td>持续增长</td><td>継続的な成長</td></tr>
+
+      <!-- CTA (Form Section) -->
+      <tr><td>CTA (Form) > Left</td><td>h2</td><td>Ready to Accelerate Your Business?</td><td>准备好加速你的业务了吗？</td><td>ビジネスを加速する準備はできていますか？</td></tr>
+      <tr><td>CTA (Form) > Left</td><td>p.subtitle</td><td>See a 10x productivity increase with AI Sales Assistant</td><td>借助 AI 销售助理，实现 10 倍生产力提升</td><td>AIセールスアシスタントで生産性を10倍に</td></tr>
+
+      <tr><td>CTA (Form) > Benefits</td><td>h4</td><td>Save Human Labor Cost</td><td>节省人工成本</td><td>人件費を削減</td></tr>
+      <tr><td>CTA (Form) > Benefits</td><td>p</td><td>Replace expensive 24/7 support teams with AI sales assistant that never sleeps, never takes breaks, and scales infinitely at zero marginal cost.</td><td>用从不休息、零边际成本、可无限扩展的 AI 销售助理，替代昂贵的 24/7 支持团队。</td><td>高コストな24時間サポート体制を、眠らず休まず無限にスケールするAIセールスアシスタントに置き換えます。限界費用はゼロ。</td></tr>
+
+      <tr><td>CTA (Form) > Benefits</td><td>h4</td><td>Never Leave Customers Waiting Again</td><td>不再让客户等待</td><td>もうお客様を待たせない</td></tr>
+      <tr><td>CTA (Form) > Benefits</td><td>p</td><td>Stop losing users to customer frustration. Solve their problems instantly without waiting for human support.</td><td>不再因客户挫败而流失用户。无需等待人工，立即解决问题。</td><td>待ち時間による不満でユーザーを失うことはありません。人手を待たず即時に解決します。</td></tr>
+
+      <tr><td>CTA (Form) > Benefits</td><td>h4</td><td>Unlock Deep Customer Intelligence</td><td>解锁深度客户洞察</td><td>深い顧客インテリジェンスを解放</td></tr>
+      <tr><td>CTA (Form) > Benefits</td><td>p</td><td>Full visibility into every customer interaction with real-time analytics dashboard. Understand customer needs, track performance metrics, and continuously optimize your AI sales assistant's responses.</td><td>对每一次客户互动实现全可见的实时分析仪表盘。洞察客户需求，跟踪绩效指标，并持续优化 AI 销售助理的回应。</td><td>あらゆる顧客接点をリアルタイムダッシュボードで可視化。顧客ニーズを把握し、指標を追跡し、AIの応答を継続的に最適化。</td></tr>
+
+      <tr><td>CTA (Form) > Right</td><td>h2.form-title</td><td>Get a 15-day trial to boost your sales cycles with AI-powered sales assistant.</td><td>获取 15 天试用，用 AI 驱动的销售助理加速你的销售周期。</td><td>AI搭載のセールスアシスタントで営業サイクルを加速。15日間のトライアルを入手。</td></tr>
+      <tr><td>CTA (Form) > Right</td><td>label</td><td>Email</td><td>邮箱</td><td>メール</td></tr>
+      <tr><td>CTA (Form) > Right</td><td>label</td><td>First name</td><td>名</td><td>名</td></tr>
+      <tr><td>CTA (Form) > Right</td><td>label</td><td>Last name</td><td>姓</td><td>姓</td></tr>
+      <tr><td>CTA (Form) > Right</td><td>label</td><td>Company name</td><td>公司名称</td><td>会社名</td></tr>
+      <tr><td>CTA (Form) > Right</td><td>label</td><td>Annually Support Customer Conversations</td><td>年度支持的客户会话量</td><td>年間サポートする顧客会話数</td></tr>
+      <tr><td>CTA (Form) > Right</td><td>option</td><td>Please select</td><td>请选择</td><td>選択してください</td></tr>
+      <tr><td>CTA (Form) > Right</td><td>option</td><td>Less than 9,999</td><td>少于 9,999</td><td>9,999 未満</td></tr>
+      <tr><td>CTA (Form) > Right</td><td>option</td><td>10,000 - 49,999</td><td>10,000 - 49,999</td><td>10,000 - 49,999</td></tr>
+      <tr><td>CTA (Form) > Right</td><td>option</td><td>50,000 - 249,999</td><td>50,000 - 249,999</td><td>50,000 - 249,999</td></tr>
+      <tr><td>CTA (Form) > Right</td><td>option</td><td>250,000+</td><td>250,000+</td><td>250,000+</td></tr>
+      <tr><td>CTA (Form) > Right</td><td>option</td><td>Not sure</td><td>不确定</td><td>不明</td></tr>
+      <tr><td>CTA (Form) > Right</td><td>button</td><td>Start a free trial</td><td>开始免费试用</td><td>無料トライアルを開始</td></tr>
+      <tr><td>CTA (Form) > Right</td><td>footer</td><td>By clicking submit, you acknowledge our Privacy Policy and agree to receive email communications from us. You can unsubscribe at any time.</td><td>点击提交即表示你已阅读并认可我们的《隐私政策》，并同意接收我们的电子邮件。你可随时取消订阅。</td><td>送信をクリックすると、当社の「プライバシーポリシー」に同意し、当社からのメール配信を受け取ることに同意したものとみなされます。配信はいつでも解除できます。</td></tr>
+      <tr><td>CTA (Form) > Right</td><td>link</td><td>Privacy Policy</td><td>隐私政策</td><td>プライバシーポリシー</td></tr>
+
+      <!-- Footer -->
+      <tr><td>Footer > Brand</td><td>h3.logo</td><td>Marsmind</td><td>Marsmind</td><td>Marsmind</td></tr>
+      <tr><td>Footer > Brand</td><td>p</td><td>AI-powered business excellence through intelligent automation</td><td>以智能自动化驱动的 AI 赋能业务卓越</td><td>インテリジェントオートメーションで実現するAI主導のビジネスエクセレンス</td></tr>
+      <tr><td>Footer > Bottom</td><td>p</td><td>&copy; 2025 Marsmind. All rights reserved.</td><td>&copy; 2025 Marsmind. 保留所有权利。</td><td>&copy; 2025 Marsmind. 無断転載を禁じます。</td></tr>
+      <tr><td>Footer > Legal</td><td>link</td><td>Privacy Policy</td><td>隐私政策</td><td>プライバシーポリシー</td></tr>
+      <tr><td>Footer > Legal</td><td>link</td><td>Terms of Service</td><td>服务条款</td><td>利用規約</td></tr>
+      <tr><td>Footer > Legal</td><td>link</td><td>Cookie Policy</td><td>Cookie 政策</td><td>クッキーポリシー</td></tr>
+
+      <!-- Utility -->
+      <tr><td>Utility</td><td>button (aria-label)</td><td>Back to top</td><td>返回顶部</td><td>ページ上部へ戻る</td></tr>
+
+    </tbody>
+  </table>
+
+  <p class="small">注：本清单聚焦可见文本；图像的替代文本（alt）与无障碍标签（aria-label）仅在影响用户体验时收录。</p>
+
+  <script>
+    (function(){
+      function splitLevels(path){
+        if(!path) return ["","",""];
+        const parts = String(path).split('>').map(s => s.trim());
+        return [parts[0]||'', parts[1]||'', parts[2]||''];
+      }
+      function escapeCsv(val){
+        const s = (val==null? '': String(val));
+        const escaped = s.replace(/"/g,'""');
+        return '"' + escaped + '"';
+      }
+      function buildCsv(includeHeader=true){
+        const table = document.querySelector('table');
+        const rows = Array.from(table.tBodies[0].rows);
+        const header = ["层级1","层级2","层级3","层级路径","元素类型","英文原文","简体中文","日本語"];
+        const lines = [];
+        if(includeHeader) lines.push(header.map(escapeCsv).join(','));
+        for(const tr of rows){
+          const tds = tr.cells;
+          if(tds.length < 5) continue;
+          const tableEl = tr.parentElement?.parentElement;
+          const hasLevels = tableEl?.classList.contains('has-levels');
+          const path = tds[hasLevels ? 3 : 0].innerText.trim();
+          const [l1,l2,l3] = splitLevels(path);
+          const type = tds[hasLevels ? 4 : 1].innerText.trim();
+          const en = tds[hasLevels ? 5 : 2].innerText.trim();
+          const zh = tds[hasLevels ? 6 : 3].innerText.trim();
+          const ja = tds[hasLevels ? 7 : 4].innerText.trim();
+          const rowArr = [l1,l2,l3,path,type,en,zh,ja];
+          lines.push(rowArr.map(escapeCsv).join(','));
+        }
+        return lines.join('\n');
+      }
+      function downloadCsv(filename, content){
+        const BOM = '\uFEFF';
+        const blob = new Blob([BOM + content], {type: 'text/csv;charset=utf-8;'});
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = filename;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        URL.revokeObjectURL(url);
+      }
+      function augmentTableWithLevels(){
+        const table = document.querySelector('table');
+        if(!table) return;
+        const theadRow = table.tHead && table.tHead.rows[0];
+        const tbody = table.tBodies[0];
+        if(!theadRow || !tbody) return;
+        if(table.classList.contains('has-levels')) return;
+        const labels = [
+          {text:'层级1', cls:'col-l1'},
+          {text:'层级2', cls:'col-l2'},
+          {text:'层级3', cls:'col-l3'}
+        ];
+        for(let i = labels.length - 1; i >= 0; i--){
+          const th = document.createElement('th');
+          th.textContent = labels[i].text;
+          th.className = labels[i].cls;
+          theadRow.insertBefore(th, theadRow.cells[0]);
+        }
+        Array.from(tbody.rows).forEach(tr => {
+          const pathCell = tr.cells[0];
+          const [l1,l2,l3] = splitLevels(pathCell ? pathCell.innerText.trim() : '');
+          const c3 = tr.insertCell(0); c3.textContent = l3; c3.className = 'level-cell';
+          const c2 = tr.insertCell(0); c2.textContent = l2; c2.className = 'level-cell';
+          const c1 = tr.insertCell(0); c1.textContent = l1; c1.className = 'level-cell';
+        });
+        table.classList.add('has-levels');
+      }
+      document.addEventListener('DOMContentLoaded', function(){
+        augmentTableWithLevels();
+        const btnExport = document.getElementById('btnExportCsv');
+        const btnCopy = document.getElementById('btnCopyCsv');
+        const chkHeader = document.getElementById('chkHeader');
+        if(btnExport){
+          btnExport.addEventListener('click', () => {
+            const csv = buildCsv(!!chkHeader?.checked);
+            const ts = new Date().toISOString().slice(0,19).replace(/[:T]/g,'-');
+            downloadCsv(`text-map-${ts}.csv`, csv);
+          });
+        }
+        if(btnCopy){
+          btnCopy.addEventListener('click', async () => {
+            const csv = buildCsv(!!chkHeader?.checked);
+            try{
+              await navigator.clipboard.writeText(csv);
+              btnCopy.textContent = '已复制';
+              setTimeout(()=> btnCopy.textContent = '复制 CSV', 1200);
+            }catch(e){
+              btnCopy.textContent = '复制失败';
+              setTimeout(()=> btnCopy.textContent = '复制 CSV', 1500);
+            }
+          });
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

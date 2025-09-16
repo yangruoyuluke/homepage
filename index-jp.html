@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marsmind - AI駆動の営業・カスタマーサービスの卓越性</title>
+    
+    <!-- Google Fonts - Light Weight System -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/contact.css">
+    <link rel="stylesheet" href="css/cta-overrides.css">
+    <link rel="stylesheet" href="css/cta-text-swap.css">
+    <style>
+        /* Override to ensure 3-column layout for Platform Features */
+        @media (min-width: 1025px) {
+            .platform-features .features-grid {
+                display: grid !important;
+                grid-template-columns: repeat(3, 1fr) !important;
+                gap: 1.5rem !important;
+            }
+            /* Force hero headline to exactly two lines on desktop */
+            .hero-headline .line-1,
+            .hero-headline .line-2 {
+                display: block;
+                white-space: nowrap;
+            }
+        }
+    </style>
+    <link rel="stylesheet" href="css/overrides.css">
+    <link rel="stylesheet" href="css/back-to-top.css">
+    <link rel="stylesheet" href="css/mobile-menu-fix.css">
+    <link rel="stylesheet" href="css/lang-menu-fix.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <!-- Mobile Logo -->
+        <div class="mobile-nav-brand">
+            <a href="#home" class="logo-irregular logo-irregular--mobile" aria-label="MarsMind.co ロゴ" style="--logo-url: url('assets/images/logo-mobile.png');"></a>
+        </div>
+        
+        <div class="nav-container">
+            <div class="nav-pill">
+                <div class="nav-brand">
+                    <a href="#home" class="logo-irregular logo-irregular--desktop" aria-label="MarsMind.co ロゴ" style="--logo-url: url('assets/images/logo-desktop.png');"></a>
+                </div>
+                <div class="nav-center">
+                    <a href="#home" class="nav-link active">ホーム</a>
+                    <a href="#why-marsmind" class="nav-link">課題</a>
+                    <a href="#solutions" class="nav-link">ソリューション</a>
+                    <a href="#how-it-works" class="nav-link">プロセス</a>
+                    <a href="#features" class="nav-link">機能</a>
+                    
+                </div>
+                <div class="nav-end">
+                    <div class="lang-menu" aria-label="言語">
+                        <button class="lang-toggle" aria-haspopup="true" aria-expanded="false" title="Language">
+                            <i class="fas fa-globe" aria-hidden="true"></i>
+                        </button>
+                        <div class="lang-dropdown" role="menu">
+                            <a href="index.html" lang="en" role="menuitem">English</a>
+                            <a href="index-cn.html" lang="zh-CN" role="menuitem">中文</a>
+                            <a href="index-jp.html" lang="ja" role="menuitem">日本語</a>
+                        </div>
+                    </div>
+                    <button class="btn-nav-ghost">ログイン</button>
+                    <button class="btn-nav-primary">今すぐ開始</button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <button class="mobile-menu-toggle" id="mobileToggle">
+            <span></span>
+            <span></span>
+        </button>
+        <div class="mobile-menu" id="mobileMenu">
+            <div class="mobile-menu-content">
+                <a href="#home" class="mobile-link">ホーム</a>
+                <a href="#why-marsmind" class="mobile-link">課題</a>
+                <a href="#solutions" class="mobile-link">ソリューション</a>
+                <a href="#how-it-works" class="mobile-link">プロセス</a>
+                <a href="#features" class="mobile-link">機能</a>
+                
+                <div class="mobile-actions">
+                    <button class="btn-mobile-ghost">ログイン</button>
+                    <button class="btn-mobile-primary">今すぐ開始</button>
+                </div>
+                <div class="mobile-lang-menu" aria-label="言語">
+                    <button class="lang-toggle" aria-haspopup="true" aria-expanded="false" title="Language">
+                        <i class="fas fa-globe" aria-hidden="true"></i>
+                    </button>
+                    <div class="lang-dropdown" role="menu">
+                        <a href="index.html" lang="en" role="menuitem">English</a>
+                        <a href="index-cn.html" lang="zh-CN" role="menuitem">中文</a>
+                        <a href="index-jp.html" lang="ja" role="menuitem">日本語</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <!-- Background Image -->
+        <div class="hero-background">
+            <img src="assets/images/hero-background.jpg" alt="背景" class="hero-bg-image">
+            <div class="hero-bg-overlay"></div>
+        </div>
+        
+        <div class="hero-container">
+            <div class="hero-main-content">
+                <div class="hero-left">
+                    <h1 class="hero-headline">
+                        <span class="line-1">利益を生む顧客対話を実現</span>
+                        <span class="line-2"><span class="gradient-text">AIセールスアシスタント</span>によって</span>
+                    </h1>
+                    
+                    <p class="hero-subtitle">
+                        24時間365日稼働するAIセールスアシスタントがリードを育成し、チームの生産性を何倍にも高めます。
+                        お客様にふさわしいコンシェルジュ体験を提供します。
+                    </p>
+                    
+                    <div class="hero-cta-group">
+                        <button class="btn-hero-primary">
+                            <span class="btn-text">無料トライアルを開始</span>
+                            <div class="btn-arrow-circle">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                                    <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Why Marsmind Section - Pain Points with Solutions -->
+    <section class="why-marsmind" id="why-marsmind">
+        <div class="section-container">
+            <div class="section-header">
+                <div class="section-label">あなたの課題</div>
+                <h2><span class="gradient-text">AIを活用したソリューション</span><br>でビジネス課題を解決</h2>
+                <p>任意の課題をクリックすると、Marsmind の解決方法が表示されます。</p>
+            </div>
+            
+            <div class="two-column-layout">
+                <!-- Left Column: Your Challenges -->
+                <div class="challenges-column">
+                    <h3 class="column-title">あなたの課題</h3>
+                    <div class="challenges-list">
+                        <!-- Support Cost Challenge -->
+                        <div class="challenge-card active" data-solution="support">
+                            <div class="challenge-icon">
+                                <i class="fas fa-dollar-sign"></i>
+                            </div>
+                            <div class="challenge-content">
+                                <h4>サポートコストが利益率を圧迫</h4>
+                                <p>24時間365日の対応や多言語スタッフを維持できない。チームは繰り返しの質問に追われ、シフトによって品質がばらつきます。</p>
+                            </div>
+                        </div>
+
+                        <!-- Knowledge Loss Challenge -->
+                        <div class="challenge-card" data-solution="knowledge">
+                            <div class="challenge-icon">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div class="challenge-content">
+                                <h4>ナレッジが人とともに流出する</h4>
+                                <p>ベテランが退職すると、長年の知見と顧客関係が失われます。新入社員は戦力化まで数カ月苦労します。</p>
+                            </div>
+                        </div>
+
+                        <!-- Information Chaos Challenge -->
+                        <div class="challenge-card" data-solution="data">
+                            <div class="challenge-icon">
+                                <i class="fas fa-puzzle-piece"></i>
+                            </div>
+                            <div class="challenge-content">
+                                <h4>情報が散在している</h4>
+                                <p>顧客データがWhatsAppやメール、PCに分散。重要な情報が失われ、フォローアップが抜け落ちます。</p>
+                            </div>
+                        </div>
+
+                        <!-- Process Inefficiency Challenge -->
+                        <div class="challenge-card" data-solution="process">
+                            <div class="challenge-icon">
+                                <i class="fas fa-cogs"></i>
+                            </div>
+                            <div class="challenge-content">
+                                <h4>手作業のプロセスが成長を阻害</h4>
+                                <p>複雑なワークフローには常時の人手による監視が必要。重要なタスクが抜け落ち、対応が遅れます。</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Marsmind Solutions -->
+                <div class="solutions-column">
+                    <h3 class="column-title">Marsmind のソリューション</h3>
+                    
+                    <!-- Support Cost Solution -->
+                    <div class="solution-card active" id="support-solution">
+                        <div class="solution-header">
+                            <div class="solution-icon">
+                                <i class="fas fa-headset"></i>
+                            </div>
+                            <h4>インテリジェントサポート自動化</h4>
+                        </div>
+                        <div class="solution-content">
+                            <div class="solution-points">
+                                <div class="solution-point">
+                                    <i class="fas fa-check-circle"></i>
+                                    <div>
+                                        <strong>24時間365日・多言語サポート</strong>
+                                        <p>あらゆる言語で常時対応—残業・夜勤コストは不要</p>
+                                    </div>
+                                </div>
+                                <div class="solution-point">
+                                    <i class="fas fa-check-circle"></i>
+                                    <div>
+                                        <strong>自己学習システム</strong>
+                                        <p>貴社の優秀な営業手法から自動学習し、よくある質問に完璧に対応</p>
+                                    </div>
+                                </div>
+                                <div class="solution-point">
+                                    <i class="fas fa-check-circle"></i>
+                                    <div>
+                                        <strong>スマートエスカレーション</strong>
+                                        <p>複雑な案件は最適な担当者へ即時に振り分け</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Knowledge Retention Solution -->
+                    <div class="solution-card" id="knowledge-solution">
+                        <div class="solution-header">
+                            <div class="solution-icon">
+                                <i class="fas fa-brain"></i>
+                            </div>
+                            <h4>ナレッジ保存システム</h4>
+                        </div>
+                        <div class="solution-content">
+                            <div class="solution-points">
+                                <div class="solution-point">
+                                    <i class="fas fa-check-circle"></i>
+                                    <div>
+                                        <strong>瞬時の情報アクセス</strong>
+                                        <p>顧客データ・契約・見積を一元化し、1カ所で検索可能に</p>
+                                    </div>
+                                </div>
+                                <div class="solution-point">
+                                    <i class="fas fa-check-circle"></i>
+                                    <div>
+                                        <strong>シームレスな引き継ぎ</strong>
+                                        <p>人員異動時に顧客・案件・未完了タスクを自動一覧化</p>
+                                    </div>
+                                </div>
+                                <div class="solution-point">
+                                    <i class="fas fa-check-circle"></i>
+                                    <div>
+                                        <strong>知見の共有</strong>
+                                        <p>ベストプラクティスを蓄積し、チーム全体で共有</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- Data Management Solution -->
+                    <div class="solution-card" id="data-solution">
+                        <div class="solution-header">
+                            <div class="solution-icon">
+                                <i class="fas fa-database"></i>
+                            </div>
+                            <h4>統合データインテリジェンス</h4>
+                        </div>
+                        <div class="solution-content">
+                            <div class="solution-points">
+                                <div class="solution-point">
+                                    <i class="fas fa-check-circle"></i>
+                                    <div>
+                                        <strong>統合データハブ</strong>
+                                        <p>WhatsApp・メール等あらゆる情報を自動で集約</p>
+                                    </div>
+                                </div>
+                                <div class="solution-point">
+                                    <i class="fas fa-check-circle"></i>
+                                    <div>
+                                        <strong>インテリジェントインサイト</strong>
+                                        <p>顧客の声を分析し、トレンドと商機を特定</p>
+                                    </div>
+                                </div>
+                                <div class="solution-point">
+                                    <i class="fas fa-check-circle"></i>
+                                    <div>
+                                        <strong>プロアクティブ通知</strong>
+                                        <p>最適なタイミングの賢いリマインダーでフォロー漏れを防止</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- Process Automation Solution -->
+                    <div class="solution-card" id="process-solution">
+                        <div class="solution-header">
+                            <div class="solution-icon">
+                                <i class="fas fa-sync-alt"></i>
+                            </div>
+                            <h4>ワークフロー自動化エンジン</h4>
+                        </div>
+                        <div class="solution-content">
+                            <div class="solution-points">
+                                <div class="solution-point">
+                                    <i class="fas fa-check-circle"></i>
+                                    <div>
+                                        <strong>ワークフロー自動化</strong>
+                                        <p>全ての会話を追跡し、次のアクションを自動実行</p>
+                                    </div>
+                                </div>
+                                <div class="solution-point">
+                                    <i class="fas fa-check-circle"></i>
+                                    <div>
+                                        <strong>スマートリマインダー</strong>
+                                        <p>重要なタイミングで営業と顧客に自動通知</p>
+                                    </div>
+                                </div>
+                                <div class="solution-point">
+                                    <i class="fas fa-check-circle"></i>
+                                    <div>
+                                        <strong>レポート作成</strong>
+                                        <p>すべてのやり取りを実行可能なビジネスインテリジェンスへ</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                    
+                    <!-- Single Solution Actions Button Container -->
+                    <div class="solution-actions" id="solution-actions-container">
+                        <a href="#case-study" class="btn-case-pill active" data-solution="support" style="display: inline-flex;">
+                            <span class="btn-label">導入事例を見る</span>
+                            <span class="btn-arrow-circle"><i class="fas fa-arrow-right"></i></span>
+                        </a>
+                        <a href="#case-study" class="btn-case-pill" data-solution="knowledge" style="display: none;">
+                            <span class="btn-label">導入事例を見る</span>
+                            <span class="btn-arrow-circle"><i class="fas fa-arrow-right"></i></span>
+                        </a>
+                        <a href="#case-study" class="btn-case-pill" data-solution="data" style="display: none;">
+                            <span class="btn-label">導入事例を見る</span>
+                            <span class="btn-arrow-circle"><i class="fas fa-arrow-right"></i></span>
+                        </a>
+                        <a href="#case-study" class="btn-case-pill" data-solution="process" style="display: none;">
+                            <span class="btn-label">導入事例を見る</span>
+                            <span class="btn-arrow-circle"><i class="fas fa-arrow-right"></i></span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Solutions Section -->
+    <section class="solutions" id="solutions">
+        <div class="section-container">
+            <div class="section-header">
+                <div class="section-label">コアソリューション</div>
+                <h2>賢く働き、がむしゃらに働かない。成約を増やしましょう。</h2>
+                <p>AIセールスアシスタントが下準備を担い、営業チームの生産性を何倍にも高めます。</p>
+            </div>
+            
+            <div class="two-column-grid">
+                <div class="grid-card feature-card-large">
+                    <div class="solution-icon-large">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>AIカスタマーサービス</h3>
+                    <p class="lead-text">学習し続ける24時間365日のインテリジェントサポート</p>
+                    <div class="feature-stats">
+                        <div class="mini-stat">
+                            <span class="mini-value">80%</span>
+                            <span class="mini-label">問い合わせ解決率</span>
+                        </div>
+                        <div class="mini-stat">
+                            <span class="mini-value">60%</span>
+                            <span class="mini-label">コスト削減</span>
+                        </div>
+                    </div>
+
+                </div>
+                
+                <div class="grid-card feature-card-large">
+                    <div class="solution-icon-large">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>セールスインテリジェンス</h3>
+                    <p class="lead-text">AIの洞察でコンバージョンを向上</p>
+                    <div class="feature-stats">
+                        <div class="mini-stat">
+                            <span class="mini-value">45%</span>
+                            <span class="mini-label">コンバージョン増加</span>
+                        </div>
+                        <div class="mini-stat">
+                            <span class="mini-value">3x</span>
+                            <span class="mini-label">フォローアップ3倍高速化</span>
+                        </div>
+                    </div>
+
+                    <div class="break-element rounded-corner"></div>
+                </div>
+                
+                <div class="grid-card feature-card-large">
+                    <div class="solution-icon-large">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>ナレッジマネジメント</h3>
+                    <p class="lead-text">退職してもノウハウを失わない</p>
+                    <div class="feature-stats">
+                        <div class="mini-stat">
+                            <span class="mini-value">100%</span>
+                            <span class="mini-label">ナレッジ保持</span>
+                        </div>
+                        <div class="mini-stat">
+                            <span class="mini-value">5x</span>
+                            <span class="mini-label">オンボーディング5倍高速化</span>
+                        </div>
+                    </div>
+
+                    <div class="break-element organic-shape"></div>
+                </div>
+                
+                <div class="grid-card feature-card-large">
+                    <div class="solution-icon-large">
+                        <i class="fas fa-sync-alt"></i>
+                    </div>
+                    <h3>プロセス自動化</h3>
+                    <p class="lead-text">ワークフローを自動化し、成長に集中</p>
+                    <div class="feature-stats">
+                        <div class="mini-stat">
+                            <span class="mini-value">70%</span>
+                            <span class="mini-label">時間削減</span>
+                        </div>
+                        <div class="mini-stat">
+                            <span class="mini-value">ゼロ</span>
+                            <span class="mini-label">手作業ミス</span>
+                        </div>
+                    </div>
+
+                    <div class="break-element circle-cutout"></div>
+                </div>
+            </div>
+            <div class="solutions-footnote">
+                *注：MarsMind プラットフォーム利用者を対象に、3カ月のベースライン期と導入後の期間でユーザーデータを比較した縦断研究
+            </div>
+        </div>
+    </section>
+
+    <!-- Customer Success Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="section-container">
+            <div class="section-header">
+                <div class="section-label">導入事例</div>
+                <h2>実在企業の<span class="gradient-text">リアルな成果</span></h2>
+                <p>AIセールスアシスタントが案件創出と成約率をどう高めるかをご覧ください</p>
+            </div>
+            
+            <div class="two-column-grid">
+                <div class="grid-card testimonial-large">
+                    <div class="quote-icon">
+                        <i class="fas fa-quote-left"></i>
+                    </div>
+                    <p class="testimonial-text">「Marsmind によってカスタマーサービスが一変しました。応答時間は数時間から数秒に短縮され、満足度スコアは45%上がりました。」</p>
+                    <div class="author-section">
+                        <div class="author-avatar">SC</div>
+                        <div class="author-details">
+                            <h4>Sarah Chen</h4>
+                            <span>カスタマーサクセス担当VP、TechCorp</span>
+                        </div>
+                    </div>
+                    <div class="result-badge">満足度が45%向上</div>
+                    <div class="break-element quote-tail"></div>
+                </div>
+                
+                <div class="grid-card testimonial-large">
+                    <div class="quote-icon">
+                        <i class="fas fa-quote-left"></i>
+                    </div>
+                    <p class="testimonial-text">サービス品質を向上させつつコストを60%削減。AIが人手を介さずに問い合わせの80%を処理します。</p>
+                    <div class="author-section">
+                        <div class="author-avatar">MR</div>
+                        <div class="author-details">
+                            <h4>Michael Rodriguez</h4>
+                            <span>COO、GlobalRetail Inc.</span>
+                        </div>
+                    </div>
+                    <div class="result-badge">コスト60%削減</div>
+                    <div class="break-element geometric-break"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section class="call-to-action" id="call-to-action">
+        <div class="cta-background" id="cta-background"></div>
+        <div class="cta-container">
+            <div class="painting-wrapper">
+                <div class="white-block" id="painting-image"></div>
+                <h2 class="cta-title">営業サイクルを加速し、機会を逃さない。</h2>
+                <div class="cta-action-group">
+                    <button class="cta-pill-button">
+                        <span>無料トライアルを開始</span>
+                        <div class="cta-arrow-circle">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                                <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Platform Features Section -->
+    <section class="platform-features" id="features">
+        <div class="section-container">
+            <div class="section-header">
+                <div class="section-label">プラットフォーム機能</div>
+                <h2><span class="gradient-text">あらゆる企業規模</span>に対応</h2>
+                <p>無数の実運用で磨かれた強力で独自の機能群</p>
+            </div>
+            
+            <div class="features-grid">
+                <!-- Row 1 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>人間らしい対話</h3>
+                    <p>テキスト・音声・画像を横断する文脈理解型の滑らかなAI対話で顧客を惹きつける</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>MarsMind GenAI<sup style="font-size: 0.5em; vertical-align: super;">™</sup></h3>
+                    <p>MarsMind GenAI テクノロジーシステム。複数の大規模言語モデルとAI機能を統合し、知的対話・データ洞察・継続学習を実現</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <h3>セルフオーディット型ナレッジ</h3>
+                    <p>自動学習と容易な手動更新で、常に最新・適切なナレッジベースを維持</p>
+                </div>
+                
+                <!-- Row 2 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3>グループチャットへのスマート介入</h3>
+                    <p>グループチャット内で能動的に分析・応答し、常にお客様と足並みを揃える</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
+                    <h3>チャット起点の分析＆ダッシュボード</h3>
+                    <p>自動レポートとスマートなフィードバック分類で、実行可能なビジネスインサイトを獲得</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>セキュアでコンプライアンス対応の運用</h3>
+                    <p>エンドツーエンド暗号化と業界標準のセキュリティでデータを保護</p>
+                </div>
+                
+                <!-- Row 3 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-exchange-alt"></i>
+                    </div>
+                    <h3>ダイナミックな協業</h3>
+                    <p>AIと人の対応を滑らかに切り替え、品質と柔軟性を両立</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-tachometer-alt"></i>
+                    </div>
+                    <h3>リアルタイム分析</h3>
+                    <p>ライブダッシュボード・カスタムレポート・予測インサイト</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-plug"></i>
+                    </div>
+                    <h3>簡単連携</h3>
+                    <p>APIやネイティブ連携で100以上のツールと接続</p>
+                </div>
+            </div>
+            <div class="features-dashboard-image">
+                <img src="assets/images/dashboard-screenshot.jpg" alt="AI運用ダッシュボードの概要" loading="lazy">
+            </div>
+            <p class="features-dashboard-caption">分析を活用して業務を改善し、エンゲージメントを高め、的確なマーケティング判断を下す</p>
+        </div>
+    </section>
+
+    <!-- How It Works Section (moved below Features) -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="section-container">
+            <div class="section-header">
+                <div class="section-label">仕組み</div>
+                <h2><span class="gradient-text">数日</span>でセットアップから成果へ</h2>
+                <p>AIセールスアシスタントを素早く立ち上げ、継続的に改善</p>
+            </div>
+            
+            <div class="process-flow-container">
+                <!-- Central Vertical Line -->
+                <div class="central-line"></div>
+                
+                <!-- Process Cards Grid -->
+                <div class="process-grid">
+                    <!-- Step 1 - Left -->
+                    <div class="process-card left">
+                        <div class="process-dot"></div>
+                        <div class="step-connector"></div>
+                        <div class="step-number-large">01</div>
+                        <h3>AIセールスアシスタントをトレーニング</h3>
+                        <p>基本知識をアップロードし、AIがあなたのビジネスを学習</p>
+                        <div class="training-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill"></div>
+                            </div>
+                            <span class="progress-text">1日間のトレーニング</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 2 - Right -->
+                    <div class="process-card right">
+                        <div class="process-dot"></div>
+                        <div class="step-connector"></div>
+                        <div class="step-number-large">02</div>
+                        <h3>接続と統合</h3>
+                        <p>ワンクリックで顧客接点と各チャネルに接続</p>
+                        <div class="integration-icons">
+                            <i class="fab fa-slack"></i>
+                            <i class="fab fa-microsoft"></i>
+                            <i class="fas fa-envelope"></i>
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 3 - Left -->
+                    <div class="process-card left">
+                        <div class="process-dot"></div>
+                        <div class="step-connector"></div>
+                        <div class="step-number-large">03</div>
+                        <h3>導入とスケール</h3>
+                        <p>24時間リアルタイムの人間らしい対話で継続的に改善</p>
+                        <div class="deploy-metrics">
+                            <span class="metric-badge">24時間で稼働開始</span>
+                            <span class="metric-badge">ダウンタイムなし</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 4 - Right -->
+                    <div class="process-card right">
+                        <div class="process-dot"></div>
+                        <div class="step-connector"></div>
+                        <div class="step-number-large">04</div>
+                        <h3>最適化と成長</h3>
+                        <p>すぐに本番稼働し、ひとつのダッシュボードで全指標の改善を確認</p>
+                        <div class="growth-chart">
+                            <i class="fas fa-chart-line"></i>
+                            <span class="growth-text">継続的な成長</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- CTA Section -->
+    <section class="cta" id="cta">
+        <div class="container">
+            <div class="cta-card">
+                <div class="cta-grid">
+                    <!-- Left: Title + Button -->
+                    <div class="cta-content">
+                        <h2>ビジネスを加速する準備はできていますか？</h2>
+                        
+                        <p class="cta-subtitle">AIセールスアシスタントで生産性を10倍に</p>
+                        
+                        <div class="cta-benefits-grid">
+                            <div class="cta-benefit-card">
+                                <h4>人件費を削減</h4>
+                                <p>高コストな24時間サポート体制を、眠らず休まず無限にスケールするAIセールスアシスタントに置き換えます。限界費用はゼロ。</p>
+                            </div>
+                            
+                            <div class="cta-benefit-card">
+                                <h4>もうお客様を待たせない</h4>
+                                <p>待ち時間による不満でユーザーを失うことはありません。人手を待たず即時に解決します。</p>
+                            </div>
+                            
+                            <div class="cta-benefit-card">
+                                <h4>深い顧客インテリジェンスを解放</h4>
+                                <p>あらゆる顧客接点をリアルタイムダッシュボードで可視化。顧客ニーズを把握し、指標を追跡し、AIの応答を継続的に最適化。</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Right: Contact Form -->
+                    <div class="cta-form-wrapper">
+                        <div class="contact-card" role="form" aria-labelledby="contactTitle">
+                            <h2 id="contactTitle" class="form-title">AI搭載のセールスアシスタントで営業サイクルを加速。15日間のトライアルを入手。</h2>
+                            <form id="contactForm" class="contact-form" novalidate>
+                                <div class="form-row">
+                                    <div class="form-group full">
+                                        <label for="email">メール <span class="required">*</span></label>
+                                        <input type="email" id="email" name="email" placeholder="メール" required>
+                                    </div>
+                                </div>
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="firstName">名 <span class="required">*</span></label>
+                                        <input type="text" id="firstName" name="firstName" placeholder="名" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="lastName">姓 <span class="required">*</span></label>
+                                        <input type="text" id="lastName" name="lastName" placeholder="姓" required>
+                                    </div>
+                                </div>
+                                <div class="form-row">
+                                    <div class="form-group full">
+                                        <label for="company">会社名 <span class="required">*</span></label>
+                                        <input type="text" id="company" name="company" placeholder="会社名" required>
+                                    </div>
+                                </div>
+                                <div class="form-row">
+                                    <div class="form-group full">
+                                        <label for="monthlyTickets">年間サポートする顧客会話数 <span class="required">*</span></label>
+                                        <select id="monthlyTickets" name="monthlyTickets" required>
+                                            <option value="" disabled selected>選択してください</option>
+                                            <option value="less-9999">9,999 未満</option>
+                                            <option value="10000-49999">10,000 - 49,999</option>
+                                            <option value="50000-249999">50,000 - 249,999</option>
+                                            <option value="250000+">250,000+</option>
+                                            <option value="not-sure">不明</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="form-actions">
+                                    <button type="submit" class="btn-contact btn-demo-submit" id="contactSubmit">
+                                        <span>無料トライアルを開始</span>
+                                        <span class="arrow-circle">
+                                            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                            </svg>
+                                        </span>
+                                    </button>
+                                    <span class="form-status" id="contactStatus" aria-live="polite"></span>
+                                </div>
+                                <div class="form-footer">
+                                    <p>送信をクリックすると、当社の <a href="#privacy-policy">プライバシーポリシー</a> に同意し、当社からのメール配信を受け取ることに同意したものとみなされます。配信はいつでも解除できます。</p>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3 class="footer-logo">Marsmind</h3>
+                    <p>インテリジェントオートメーションで実現するAI主導のビジネスエクセレンス</p>
+                </div>
+                
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Marsmind. 無断転載を禁じます。</p>
+                <div class="footer-legal">
+                    <a href="#">プライバシーポリシー</a>
+                    <a href="#">利用規約</a>
+                    <a href="#">クッキーポリシー</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top" aria-label="ページ上部へ戻る">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+            <path d="M12 20V4M5 11L12 4L19 11" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="js/why-marsmind.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/accordion.js"></script>
+</body>
+</html>

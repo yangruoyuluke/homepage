@@ -1,0 +1,47 @@
+/* Back to Top Button */
+.back-to-top {
+    position: fixed;
+    bottom: 182px;
+    right: 32px;
+    width: 40px;
+    height: 64px;
+    background: white;
+    border: 2px solid var(--primary);
+    border-radius: 32px;
+    color: var(--primary);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 16px rgba(99, 102, 241, 0.15);
+    transition: all 0.3s ease;
+    z-index: 1000;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(10px);
+}
+
+.back-to-top.visible {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.back-to-top:hover {
+    background: var(--primary);
+    color: white;
+    border-color: var(--primary-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(99, 102, 241, 0.35);
+}
+
+.back-to-top:active {
+    transform: translateY(0);
+}
+
+.back-to-top svg {
+    width: 16px;
+    height: 16px;
+}
+
+/* No responsive adjustments - button maintains same position on all devices */

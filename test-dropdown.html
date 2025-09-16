@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Language Dropdown Test</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            padding: 50px;
+            background: #f5f5f5;
+        }
+        
+        .test-container {
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+            gap: 20px;
+            padding: 20px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .lang-menu {
+            position: relative;
+            display: inline-block;
+        }
+        
+        .lang-toggle {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 44px;
+            height: 44px;
+            border-radius: 10px;
+            border: none;
+            background: transparent;
+            color: #2563EB;
+            cursor: pointer;
+            font-size: 24px;
+            transition: all 0.3s ease;
+        }
+        
+        .lang-toggle:hover {
+            color: #1D4ED8;
+            background: rgba(37, 99, 235, 0.08);
+        }
+        
+        .lang-dropdown {
+            position: absolute;
+            right: 0;
+            top: 52px;
+            min-width: 180px;
+            background: #fff;
+            border: 1px solid rgba(0,0,0,0.08);
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+            padding: 6px;
+            z-index: 10000;
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.3s ease, visibility 0.3s ease;
+            pointer-events: none;
+        }
+        
+        .lang-menu:hover .lang-dropdown {
+            opacity: 1;
+            visibility: visible;
+            pointer-events: auto;
+        }
+        
+        .lang-dropdown a {
+            display: block;
+            padding: 10px 12px;
+            border-radius: 8px;
+            color: #111827;
+            text-decoration: none;
+            font-size: 0.92rem;
+            transition: background 0.2s ease;
+        }
+        
+        .lang-dropdown a:hover {
+            background: #F3F4F6;
+        }
+        
+        .lang-dropdown a.active {
+            background: #EEF2FF;
+            color: #1E40AF;
+            font-weight: 600;
+        }
+        
+        .btn {
+            padding: 0.5rem 1.25rem;
+            border-radius: 9999px;
+            font-size: 0.9rem;
+            cursor: pointer;
+            border: none;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-ghost {
+            background: transparent;
+            color: #6B7082;
+        }
+        
+        .btn-ghost:hover {
+            background: #F5F6F8;
+            color: #0A0E27;
+        }
+        
+        .btn-primary {
+            background: linear-gradient(135deg, #667EEA 0%, #764BA2 100%);
+            color: white;
+            font-weight: 500;
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(99, 102, 241, 0.3);
+        }
+        
+        h1 {
+            margin-bottom: 30px;
+            color: #333;
+        }
+        
+        .status {
+            margin: 20px 0;
+            padding: 15px;
+            background: #e8f4fd;
+            border-radius: 8px;
+            color: #0066cc;
+        }
+    </style>
+</head>
+<body>
+    <h1>Language Dropdown Test Page</h1>
+    
+    <div class="status">
+        ✅ Hover over the globe icon to see the language dropdown menu
+    </div>
+    
+    <div class="test-container">
+        <div class="lang-menu" aria-label="Language menu">
+            <button class="lang-toggle" aria-haspopup="true" aria-expanded="false" title="Language">
+                <i class="fas fa-globe" aria-hidden="true"></i>
+            </button>
+            <div class="lang-dropdown" role="menu">
+                <a href="#" lang="en" role="menuitem" class="active">English</a>
+                <a href="#" lang="zh-CN" role="menuitem">中文</a>
+                <a href="#" lang="ja" role="menuitem">日本語</a>
+            </div>
+        </div>
+        <button class="btn btn-ghost">Login</button>
+        <button class="btn btn-primary">Get Started</button>
+    </div>
+    
+    <div style="margin-top: 40px; padding: 20px; background: white; border-radius: 10px;">
+        <h3>Test Results:</h3>
+        <ul>
+            <li>Globe icon size: 44x44px ✓</li>
+            <li>Font size: 24px ✓</li>
+            <li>Hover effect: Should show dropdown on hover ✓</li>
+            <li>Smooth transition: 0.3s ease ✓</li>
+            <li>Z-index: 10000 (ensures dropdown is on top) ✓</li>
+        </ul>
+    </div>
+    
+    <script>
+        // Optional: Add click functionality as backup
+        document.querySelector('.lang-toggle').addEventListener('click', function(e) {
+            e.stopPropagation();
+            const menu = this.closest('.lang-menu');
+            const isOpen = menu.classList.contains('open');
+            
+            if (isOpen) {
+                menu.classList.remove('open');
+                this.setAttribute('aria-expanded', 'false');
+            } else {
+                menu.classList.add('open');
+                this.setAttribute('aria-expanded', 'true');
+            }
+        });
+        
+        // Close on click outside
+        document.addEventListener('click', function(e) {
+            if (!e.target.closest('.lang-menu')) {
+                document.querySelectorAll('.lang-menu').forEach(menu => {
+                    menu.classList.remove('open');
+                    menu.querySelector('.lang-toggle').setAttribute('aria-expanded', 'false');
+                });
+            }
+        });
+    </script>
+</body>
+</html>

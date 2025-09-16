@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marsmind - AI 驱动的销售与客户服务卓越</title>
+    
+    <!-- Google Fonts - Light Weight System -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/contact.css">
+    <link rel="stylesheet" href="css/cta-overrides.css">
+    <link rel="stylesheet" href="css/cta-text-swap.css">
+    <style>
+        /* Override to ensure 3-column layout for Platform Features */
+        @media (min-width: 1025px) {
+            .platform-features .features-grid {
+                display: grid !important;
+                grid-template-columns: repeat(3, 1fr) !important;
+                gap: 1.5rem !important;
+            }
+            /* Force hero headline to exactly two lines on desktop */
+            .hero-headline .line-1,
+            .hero-headline .line-2 {
+                display: block;
+                white-space: nowrap;
+            }
+        }
+    </style>
+    <link rel="stylesheet" href="css/overrides.css">
+    <link rel="stylesheet" href="css/back-to-top.css">
+    <link rel="stylesheet" href="css/mobile-menu-fix.css">
+    <link rel="stylesheet" href="css/lang-menu-fix.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <!-- Mobile Logo -->
+        <div class="mobile-nav-brand">
+            <a href="#home" class="logo-irregular logo-irregular--mobile" aria-label="MarsMind.co 徽标" style="--logo-url: url('assets/images/logo-mobile.png');"></a>
+        </div>
+        
+        <div class="nav-container">
+            <div class="nav-pill">
+                <div class="nav-brand">
+                    <a href="#home" class="logo-irregular logo-irregular--desktop" aria-label="MarsMind.co 徽标" style="--logo-url: url('assets/images/logo-desktop.png');"></a>
+                </div>
+                <div class="nav-center">
+                    <a href="#home" class="nav-link active">首页</a>
+                    <a href="#why-marsmind" class="nav-link">挑战</a>
+                    <a href="#solutions" class="nav-link">解决方案</a>
+                    <a href="#how-it-works" class="nav-link">流程</a>
+                    <a href="#features" class="nav-link">功能</a>
+                    
+                </div>
+                <div class="nav-end">
+                    <div class="lang-menu" aria-label="语言">
+                        <button class="lang-toggle" aria-haspopup="true" aria-expanded="false" title="语言">
+                            <i class="fas fa-globe" aria-hidden="true"></i>
+                        </button>
+                        <div class="lang-dropdown" role="menu">
+                            <a href="index.html" lang="en" role="menuitem">English</a>
+                            <a href="index-cn.html" lang="zh-CN" role="menuitem">中文</a>
+                            <a href="index-jp.html" lang="ja" role="menuitem">日本語</a>
+                        </div>
+                    </div>
+                    <button class="btn-nav-ghost">登录</button>
+                    <button class="btn-nav-primary">立即开始</button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <button class="mobile-menu-toggle" id="mobileToggle">
+            <span></span>
+            <span></span>
+        </button>
+        <div class="mobile-menu" id="mobileMenu">
+            <div class="mobile-menu-content">
+                <a href="#home" class="mobile-link">首页</a>
+                <a href="#why-marsmind" class="mobile-link">挑战</a>
+                <a href="#solutions" class="mobile-link">解决方案</a>
+                <a href="#how-it-works" class="mobile-link">流程</a>
+                <a href="#features" class="mobile-link">功能</a>
+                
+                <div class="mobile-actions">
+                    <button class="btn-mobile-ghost">登录</button>
+                    <button class="btn-mobile-primary">立即开始</button>
+                </div>
+                <div class="mobile-lang-menu" aria-label="语言">
+                    <button class="lang-toggle" aria-haspopup="true" aria-expanded="false" title="语言">
+                        <i class="fas fa-globe" aria-hidden="true"></i>
+                    </button>
+                    <div class="lang-dropdown" role="menu">
+                        <a href="index.html" lang="en" role="menuitem">English</a>
+                        <a href="index-cn.html" lang="zh-CN" role="menuitem">中文</a>
+                        <a href="index-jp.html" lang="ja" role="menuitem">日本語</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <!-- Background Image -->
+        <div class="hero-background">
+            <img src="assets/images/hero-background.jpg" alt="背景" class="hero-bg-image">
+            <div class="hero-bg-overlay"></div>
+        </div>
+        
+        <div class="hero-container">
+            <div class="hero-main-content">
+                <div class="hero-left">
+                    <h1 class="hero-headline">
+                        <span class="line-1">实现驱动利润的客户对话</span>
+                        <span class="line-2">借助 <span class="gradient-text">AI 销售助理</span></span>
+                    </h1>
+                    
+                    <p class="hero-subtitle">
+                        全天候工作的 AI 销售助理，培育线索，成倍提升团队生产力。 
+                        为客户提供他们应得的礼宾级体验。
+                    </p>
+                    
+                    <div class="hero-cta-group">
+                        <button class="btn-hero-primary">
+                            <span class="btn-text">开始免费试用</span>
+                            <div class="btn-arrow-circle">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                                    <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Why Marsmind Section - Pain Points with Solutions -->
+    <section class="why-marsmind" id="why-marsmind">
+        <div class="section-container">
+            <div class="section-header">
+                <div class="section-label">您面临的挑战</div>
+                <h2>用 <span class="gradient-text">AI 驱动的解决方案</span><br>化解业务难题</h2>
+                <p>点击任一挑战，查看 Marsmind 如何解决</p>
+            </div>
+            
+            <div class="two-column-layout">
+                <!-- Left Column: Your Challenges -->
+                <div class="challenges-column">
+                    <h3 class="column-title">您面临的挑战</h3>
+                    <div class="challenges-list">
+                        <!-- Support Cost Challenge -->
+                        <div class="challenge-card active" data-solution="support">
+                            <div class="challenge-icon">
+                                <i class="fas fa-dollar-sign"></i>
+                            </div>
+                            <div class="challenge-content">
+                                <h4>客服成本压垮利润率</h4>
+                                <p>难以负担 24/7 值守或多语种人员。团队被重复问题淹没，不同班次服务质量不一。</p>
+                            </div>
+                        </div>
+
+                        <!-- Knowledge Loss Challenge -->
+                        <div class="challenge-card" data-solution="knowledge">
+                            <div class="challenge-icon">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div class="challenge-content">
+                                <h4>知识随人流失</h4>
+                                <p>资深员工离职时，多年积累的专业知识和客户关系随之消失。新员工往往需要数月才能跟上节奏。</p>
+                            </div>
+                        </div>
+
+                        <!-- Information Chaos Challenge -->
+                        <div class="challenge-card" data-solution="data">
+                            <div class="challenge-icon">
+                                <i class="fas fa-puzzle-piece"></i>
+                            </div>
+                            <div class="challenge-content">
+                                <h4>信息四处分散</h4>
+                                <p>客户数据分散在 WhatsApp、电子邮件和各台电脑上。关键信息丢失，跟进被遗漏。</p>
+                            </div>
+                        </div>
+
+                        <!-- Process Inefficiency Challenge -->
+                        <div class="challenge-card" data-solution="process">
+                            <div class="challenge-icon">
+                                <i class="fas fa-cogs"></i>
+                            </div>
+                            <div class="challenge-content">
+                                <h4>手工流程拖慢增长</h4>
+                                <p>复杂的工作流程需要持续的人工监控。重要任务从裂缝中漏掉，响应延迟。</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Marsmind Solutions -->
+                <div class="solutions-column">
+                    <h3 class="column-title">Marsmind 解决方案</h3>
+                    
+                    <!-- Support Cost Solution -->
+                    <div class="solution-card active" id="support-solution">
+                        <div class="solution-header">
+                            <div class="solution-icon">
+                                <i class="fas fa-headset"></i>
+                            </div>
+                            <h4>智能客服自动化</h4>
+                        </div>
+                        <div class="solution-content">
+                            <div class="solution-points">
+                                <div class="solution-point">
+                                    <i class="fas fa-check-circle"></i>
+                                    <div>
+                                        <strong>7×24 小时多语种支持</strong>
+                                        <p>任何语言随时可用——无需加班或夜班成本</p>
+                                    </div>
+                                </div>
+                                <div class="solution-point">
+                                    <i class="fas fa-check-circle"></i>
+                                    <div>
+                                        <strong>自学习系统</strong>
+                                        <p>从你最优秀的销售话术中自动学习，完美处理常见问题</p>
+                                    </div>
+                                </div>
+                                <div class="solution-point">
+                                    <i class="fas fa-check-circle"></i>
+                                    <div>
+                                        <strong>智能升级转接</strong>
+                                        <p>复杂问题即时转接给合适的人类专家</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Knowledge Retention Solution -->
+                    <div class="solution-card" id="knowledge-solution">
+                        <div class="solution-header">
+                            <div class="solution-icon">
+                                <i class="fas fa-brain"></i>
+                            </div>
+                            <h4>知识保全系统</h4>
+                        </div>
+                        <div class="solution-content">
+                            <div class="solution-points">
+                                <div class="solution-point">
+                                    <i class="fas fa-check-circle"></i>
+                                    <div>
+                                        <strong>信息即时可得</strong>
+                                        <p>将全部客户数据、合同与报价集中到一个可搜索的位置</p>
+                                    </div>
+                                </div>
+                                <div class="solution-point">
+                                    <i class="fas fa-check-circle"></i>
+                                    <div>
+                                        <strong>无缝交接</strong>
+                                        <p>员工变动时自动列出所有客户、项目与未办任务</p>
+                                    </div>
+                                </div>
+                                <div class="solution-point">
+                                    <i class="fas fa-check-circle"></i>
+                                    <div>
+                                        <strong>经验共享</strong>
+                                        <p>沉淀最佳实践并在全团队共享</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- Data Management Solution -->
+                    <div class="solution-card" id="data-solution">
+                        <div class="solution-header">
+                            <div class="solution-icon">
+                                <i class="fas fa-database"></i>
+                            </div>
+                            <h4>统一数据智能</h4>
+                        </div>
+                        <div class="solution-content">
+                            <div class="solution-points">
+                                <div class="solution-point">
+                                    <i class="fas fa-check-circle"></i>
+                                    <div>
+                                        <strong>统一数据枢纽</strong>
+                                        <p>自动整合来自 WhatsApp、邮件及其他渠道的信息</p>
+                                    </div>
+                                </div>
+                                <div class="solution-point">
+                                    <i class="fas fa-check-circle"></i>
+                                    <div>
+                                        <strong>智能洞察</strong>
+                                        <p>分析客户反馈，识别趋势与机会</p>
+                                    </div>
+                                </div>
+                                <div class="solution-point">
+                                    <i class="fas fa-check-circle"></i>
+                                    <div>
+                                        <strong>主动提醒</strong>
+                                        <p>在恰当时机的智能提醒下，绝不漏掉任何跟进</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- Process Automation Solution -->
+                    <div class="solution-card" id="process-solution">
+                        <div class="solution-header">
+                            <div class="solution-icon">
+                                <i class="fas fa-sync-alt"></i>
+                            </div>
+                            <h4>工作流自动化引擎</h4>
+                        </div>
+                        <div class="solution-content">
+                            <div class="solution-points">
+                                <div class="solution-point">
+                                    <i class="fas fa-check-circle"></i>
+                                    <div>
+                                        <strong>工作流自动化</strong>
+                                        <p>跟踪每一次对话并自动触发下一步</p>
+                                    </div>
+                                </div>
+                                <div class="solution-point">
+                                    <i class="fas fa-check-circle"></i>
+                                    <div>
+                                        <strong>智能提醒</strong>
+                                        <p>在关键时刻自动通知销售与客户</p>
+                                    </div>
+                                </div>
+                                <div class="solution-point">
+                                    <i class="fas fa-check-circle"></i>
+                                    <div>
+                                        <strong>报告生成</strong>
+                                        <p>将一切互动转化为可执行的商业智能</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                    
+                    <!-- Single Solution Actions Button Container -->
+                    <div class="solution-actions" id="solution-actions-container">
+                        <a href="#case-study" class="btn-case-pill active" data-solution="support" style="display: inline-flex;">
+                            <span class="btn-label">查看案例研究</span>
+                            <span class="btn-arrow-circle"><i class="fas fa-arrow-right"></i></span>
+                        </a>
+                        <a href="#case-study" class="btn-case-pill" data-solution="knowledge" style="display: none;">
+                            <span class="btn-label">查看案例研究</span>
+                            <span class="btn-arrow-circle"><i class="fas fa-arrow-right"></i></span>
+                        </a>
+                        <a href="#case-study" class="btn-case-pill" data-solution="data" style="display: none;">
+                            <span class="btn-label">查看案例研究</span>
+                            <span class="btn-arrow-circle"><i class="fas fa-arrow-right"></i></span>
+                        </a>
+                        <a href="#case-study" class="btn-case-pill" data-solution="process" style="display: none;">
+                            <span class="btn-label">查看案例研究</span>
+                            <span class="btn-arrow-circle"><i class="fas fa-arrow-right"></i></span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Solutions Section -->
+    <section class="solutions" id="solutions">
+        <div class="section-container">
+            <div class="section-header">
+                <div class="section-label">核心方案</div>
+                <h2>更聪明地工作，而非更辛苦。拿下更多订单。</h2>
+                <p>你的 AI 销售助理为销售团队打好基础，成倍提升效率。</p>
+            </div>
+            
+            <div class="two-column-grid">
+                <div class="grid-card feature-card-large">
+                    <div class="solution-icon-large">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>AI 客户服务</h3>
+                    <p class="lead-text">7×24 小时智能支持，持续学习与优化</p>
+                    <div class="feature-stats">
+                        <div class="mini-stat">
+                            <span class="mini-value">80%</span>
+                            <span class="mini-label">问题解决率</span>
+                        </div>
+                        <div class="mini-stat">
+                            <span class="mini-value">60%</span>
+                            <span class="mini-label">成本降低</span>
+                        </div>
+                    </div>
+
+                </div>
+                
+                <div class="grid-card feature-card-large">
+                    <div class="solution-icon-large">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>销售智能</h3>
+                    <p class="lead-text">用 AI 洞察提升转化率</p>
+                    <div class="feature-stats">
+                        <div class="mini-stat">
+                            <span class="mini-value">45%</span>
+                            <span class="mini-label">更多转化</span>
+                        </div>
+                        <div class="mini-stat">
+                            <span class="mini-value">3x</span>
+                            <span class="mini-label">更快的跟进</span>
+                        </div>
+                    </div>
+
+                    <div class="break-element rounded-corner"></div>
+                </div>
+                
+                <div class="grid-card feature-card-large">
+                    <div class="solution-icon-large">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>知识管理</h3>
+                    <p class="lead-text">员工离职也不丢失经验</p>
+                    <div class="feature-stats">
+                        <div class="mini-stat">
+                            <span class="mini-value">100%</span>
+                            <span class="mini-label">知识保留</span>
+                        </div>
+                        <div class="mini-stat">
+                            <span class="mini-value">5x</span>
+                            <span class="mini-label">入职培训更快</span>
+                        </div>
+                    </div>
+
+                    <div class="break-element organic-shape"></div>
+                </div>
+                
+                <div class="grid-card feature-card-large">
+                    <div class="solution-icon-large">
+                        <i class="fas fa-sync-alt"></i>
+                    </div>
+                    <h3>流程自动化</h3>
+                    <p class="lead-text">自动化流程，把精力用于增长</p>
+                    <div class="feature-stats">
+                        <div class="mini-stat">
+                            <span class="mini-value">70%</span>
+                            <span class="mini-label">时间节省</span>
+                        </div>
+                        <div class="mini-stat">
+                            <span class="mini-value">零</span>
+                            <span class="mini-label">手工错误</span>
+                        </div>
+                    </div>
+
+                    <div class="break-element circle-cutout"></div>
+                </div>
+            </div>
+            <div class="solutions-footnote">
+                *注：针对 MarsMind 平台用户，在 3 个月基线期与导入后期间进行的用户数据纵向对比研究
+            </div>
+        </div>
+    </section>
+
+    <!-- Customer Success Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="section-container">
+            <div class="section-header">
+                <div class="section-label">成功案例</div>
+                <h2>真实企业，<span class="gradient-text">真实成果</span></h2>
+                <p>了解 AI 销售助理如何提升销售线索与转化</p>
+            </div>
+            
+            <div class="two-column-grid">
+                <div class="grid-card testimonial-large">
+                    <div class="quote-icon">
+                        <i class="fas fa-quote-left"></i>
+                    </div>
+                    <p class="testimonial-text">“Marsmind 彻底改变了我们的客户服务。响应时间从数小时降至数秒，满意度得分提升了 45%。”</p>
+                    <div class="author-section">
+                        <div class="author-avatar">SC</div>
+                        <div class="author-details">
+                            <h4>Sarah Chen</h4>
+                            <span>客户成功副总裁，TechCorp</span>
+                        </div>
+                    </div>
+                    <div class="result-badge">满意度提升 45%</div>
+                    <div class="break-element quote-tail"></div>
+                </div>
+                
+                <div class="grid-card testimonial-large">
+                    <div class="quote-icon">
+                        <i class="fas fa-quote-left"></i>
+                    </div>
+                    <p class="testimonial-text">在提升服务质量的同时将成本降低了 60%。我们的 AI 无需人工介入即可处理 80% 的咨询。</p>
+                    <div class="author-section">
+                        <div class="author-avatar">MR</div>
+                        <div class="author-details">
+                            <h4>Michael Rodriguez</h4>
+                            <span>首席运营官，GlobalRetail Inc.</span>
+                        </div>
+                    </div>
+                    <div class="result-badge">成本降低 60%</div>
+                    <div class="break-element geometric-break"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section class="call-to-action" id="call-to-action">
+        <div class="cta-background" id="cta-background"></div>
+        <div class="cta-container">
+            <div class="painting-wrapper">
+                <div class="white-block" id="painting-image"></div>
+                <h2 class="cta-title">加速你的销售周期，绝不错过任何机会。</h2>
+                <div class="cta-action-group">
+                    <button class="cta-pill-button">
+                        <span>开始免费试用</span>
+                        <div class="cta-arrow-circle">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                                <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Platform Features Section -->
+    <section class="platform-features" id="features">
+        <div class="section-container">
+            <div class="section-header">
+                <div class="section-label">平台功能</div>
+                <h2>为<span class="gradient-text">各类企业规模</span>而生</h2>
+                <p>源自无数真实场景打磨的强大、原创能力</p>
+            </div>
+            
+            <div class="features-grid">
+                <!-- Row 1 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>类人对话</h3>
+                    <p>通过文本、语音与图像开展流畅且具上下文感知的 AI 对话</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>MarsMind GenAI<sup style="font-size: 0.5em; vertical-align: super;">™</sup></h3>
+                    <p>MarsMind GenAI 技术系统，整合多种大语言模型与 AI 能力，实现智能对话、数据洞察与持续学习</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <h3>自审式知识库</h3>
+                    <p>通过自动学习与便捷的人工更新，保持知识库新鲜且相关</p>
+                </div>
+                
+                <!-- Row 2 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3>群聊智能参与</h3>
+                    <p>主动分析并在群聊中响应，让你与客户始终保持一致</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
+                    <h3>聊天驱动的分析与看板</h3>
+                    <p>通过自动生成报告与智能反馈分类，挖掘可执行的商业洞察</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>安全合规的运营</h3>
+                    <p>端到端加密与行业标准安全实践，全面保护你的数据</p>
+                </div>
+                
+                <!-- Row 3 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-exchange-alt"></i>
+                    </div>
+                    <h3>动态协作</h3>
+                    <p>在 AI 与人工坐席间平滑切换，兼顾服务质量与灵活性</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-tachometer-alt"></i>
+                    </div>
+                    <h3>实时分析</h3>
+                    <p>实时看板、自定义报告、预测性洞察</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-plug"></i>
+                    </div>
+                    <h3>易于集成</h3>
+                    <p>通过 API 或原生集成连接 100+ 工具</p>
+                </div>
+            </div>
+            <div class="features-dashboard-image">
+                <img src="assets/images/dashboard-screenshot.jpg" alt="AI 运营仪表盘概览" loading="lazy">
+            </div>
+            <p class="features-dashboard-caption">利用分析优化流程、提升参与度，并做出更明智的营销决策</p>
+        </div>
+    </section>
+
+    <!-- How It Works Section (moved below Features) -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="section-container">
+            <div class="section-header">
+                <div class="section-label">工作原理</div>
+                <h2>从配置到见效只需<span class="gradient-text">数天</span></h2>
+                <p>快速上线你的 AI 销售助理，并持续优化</p>
+            </div>
+            
+            <div class="process-flow-container">
+                <!-- Central Vertical Line -->
+                <div class="central-line"></div>
+                
+                <!-- Process Cards Grid -->
+                <div class="process-grid">
+                    <!-- Step 1 - Left -->
+                    <div class="process-card left">
+                        <div class="process-dot"></div>
+                        <div class="step-connector"></div>
+                        <div class="step-number-large">01</div>
+                        <h3>训练你的 AI 销售助理</h3>
+                        <p>上传基础知识，让 AI 销售助理学习你的业务</p>
+                        <div class="training-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill"></div>
+                            </div>
+                            <span class="progress-text">为期 1 天的训练</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 2 - Right -->
+                    <div class="process-card right">
+                        <div class="process-dot"></div>
+                        <div class="step-connector"></div>
+                        <div class="step-number-large">02</div>
+                        <h3>连接与集成</h3>
+                        <p>一键连接你的客户触点与各类渠道</p>
+                        <div class="integration-icons">
+                            <i class="fab fa-slack"></i>
+                            <i class="fab fa-microsoft"></i>
+                            <i class="fas fa-envelope"></i>
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 3 - Left -->
+                    <div class="process-card left">
+                        <div class="process-dot"></div>
+                        <div class="step-connector"></div>
+                        <div class="step-number-large">03</div>
+                        <h3>部署与扩展</h3>
+                        <p>通过 7×24 小时的实时类人对话持续改进</p>
+                        <div class="deploy-metrics">
+                            <span class="metric-badge">24 小时内上线</span>
+                            <span class="metric-badge">零停机</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 4 - Right -->
+                    <div class="process-card right">
+                        <div class="process-dot"></div>
+                        <div class="step-connector"></div>
+                        <div class="step-number-large">04</div>
+                        <h3>优化与增长</h3>
+                        <p>即刻上线，在一个仪表盘中见证各项指标全面提升</p>
+                        <div class="growth-chart">
+                            <i class="fas fa-chart-line"></i>
+                            <span class="growth-text">持续增长</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- CTA Section -->
+    <section class="cta" id="cta">
+        <div class="container">
+            <div class="cta-card">
+                <div class="cta-grid">
+                    <!-- Left: Title + Button -->
+                    <div class="cta-content">
+                        <h2>准备好加速你的业务了吗？</h2>
+                        
+                        <p class="cta-subtitle">借助 AI 销售助理，实现 10 倍生产力提升</p>
+                        
+                        <div class="cta-benefits-grid">
+                            <div class="cta-benefit-card">
+                                <h4>节省人工成本</h4>
+                                <p>用从不休息、零边际成本、可无限扩展的 AI 销售助理，替代昂贵的 24/7 支持团队。</p>
+                            </div>
+                            
+                            <div class="cta-benefit-card">
+                                <h4>不再让客户等待</h4>
+                                <p>不再因客户挫败而流失用户。无需等待人工，立即解决问题。</p>
+                            </div>
+                            
+                            <div class="cta-benefit-card">
+                                <h4>解锁深度客户洞察</h4>
+                                <p>对每一次客户互动实现全可见的实时分析仪表盘。洞察客户需求，跟踪绩效指标，并持续优化 AI 销售助理的回应。</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Right: Contact Form -->
+                    <div class="cta-form-wrapper">
+                        <div class="contact-card" role="form" aria-labelledby="contactTitle">
+                            <h2 id="contactTitle" class="form-title">获取 15 天试用，用 AI 驱动的销售助理加速你的销售周期。</h2>
+                            <form id="contactForm" class="contact-form" novalidate>
+                                <div class="form-row">
+                                    <div class="form-group full">
+                                        <label for="email">邮箱 <span class="required">*</span></label>
+                                        <input type="email" id="email" name="email" placeholder="邮箱" required>
+                                    </div>
+                                </div>
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="firstName">名 <span class="required">*</span></label>
+                                        <input type="text" id="firstName" name="firstName" placeholder="名" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="lastName">姓 <span class="required">*</span></label>
+                                        <input type="text" id="lastName" name="lastName" placeholder="姓" required>
+                                    </div>
+                                </div>
+                                <div class="form-row">
+                                    <div class="form-group full">
+                                        <label for="company">公司名称 <span class="required">*</span></label>
+                                        <input type="text" id="company" name="company" placeholder="公司名称" required>
+                                    </div>
+                                </div>
+                                <div class="form-row">
+                                    <div class="form-group full">
+                                        <label for="monthlyTickets">年度支持的客户会话量 <span class="required">*</span></label>
+                                        <select id="monthlyTickets" name="monthlyTickets" required>
+                                            <option value="" disabled selected>请选择</option>
+                                            <option value="less-9999">少于 9,999</option>
+                                            <option value="10000-49999">10,000 - 49,999</option>
+                                            <option value="50000-249999">50,000 - 249,999</option>
+                                            <option value="250000+">250,000+</option>
+                                            <option value="not-sure">不确定</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="form-actions">
+                                    <button type="submit" class="btn-contact btn-demo-submit" id="contactSubmit">
+                                        <span>开始免费试用</span>
+                                        <span class="arrow-circle">
+                                            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                            </svg>
+                                        </span>
+                                    </button>
+                                    <span class="form-status" id="contactStatus" aria-live="polite"></span>
+                                </div>
+                                <div class="form-footer">
+                                    <p>点击提交即表示你已阅读并认可我们的 <a href="#privacy-policy">隐私政策</a>，并同意接收我们的电子邮件。你可随时取消订阅。</p>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3 class="footer-logo">Marsmind</h3>
+                    <p>以智能自动化驱动的 AI 赋能业务卓越</p>
+                </div>
+                
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Marsmind. 保留所有权利。</p>
+                <div class="footer-legal">
+                    <a href="#">隐私政策</a>
+                    <a href="#">服务条款</a>
+                    <a href="#">Cookie 政策</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top" aria-label="返回顶部">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+            <path d="M12 20V4M5 11L12 4L19 11" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="js/why-marsmind.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/accordion.js"></script>
+</body>
+</html>

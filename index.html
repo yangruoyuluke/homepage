@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marsmind - AI-Powered Sales & Customer Service Excellence</title>
+    
+    <!-- Google Fonts - Light Weight System -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/contact.css">
+    <link rel="stylesheet" href="css/cta-overrides.css">
+    <link rel="stylesheet" href="css/cta-text-swap.css">
+    <style>
+        /* Override to ensure 3-column layout for Platform Features */
+        @media (min-width: 1025px) {
+            .platform-features .features-grid {
+                display: grid !important;
+                grid-template-columns: repeat(3, 1fr) !important;
+                gap: 1.5rem !important;
+            }
+            /* Force hero headline to exactly two lines on desktop */
+            .hero-headline .line-1,
+            .hero-headline .line-2 {
+                display: block;
+                white-space: nowrap;
+            }
+        }
+    </style>
+    <link rel="stylesheet" href="css/overrides.css">
+    <link rel="stylesheet" href="css/back-to-top.css">
+    <link rel="stylesheet" href="css/mobile-menu-fix.css">
+    <link rel="stylesheet" href="css/lang-menu-fix.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <!-- Mobile Logo -->
+        <div class="mobile-nav-brand">
+            <a href="#home" class="logo-irregular logo-irregular--mobile" aria-label="MarsMind.co logo" style="--logo-url: url('assets/images/logo-mobile.png');"></a>
+        </div>
+        
+        <div class="nav-container">
+            <div class="nav-pill">
+                <div class="nav-brand">
+                    <a href="#home" class="logo-irregular logo-irregular--desktop" aria-label="MarsMind.co logo" style="--logo-url: url('assets/images/logo-desktop.png');"></a>
+                </div>
+                <div class="nav-center">
+                    <a href="#home" class="nav-link active">Home</a>
+                    <a href="#why-marsmind" class="nav-link">Challenges</a>
+                    <a href="#solutions" class="nav-link">Solutions</a>
+                    <a href="#how-it-works" class="nav-link">Process</a>
+                    <a href="#features" class="nav-link">Features</a>
+                    
+                </div>
+                <div class="nav-end">
+                    <div class="lang-menu" aria-label="Language menu">
+                        <button class="lang-toggle" aria-haspopup="true" aria-expanded="false" title="Language">
+                            <i class="fas fa-globe" aria-hidden="true"></i>
+                        </button>
+                        <div class="lang-dropdown" role="menu">
+                            <a href="index.html" lang="en" role="menuitem">English</a>
+                            <a href="index-cn.html" lang="zh-CN" role="menuitem">中文</a>
+                            <a href="index-jp.html" lang="ja" role="menuitem">日本語</a>
+                        </div>
+                    </div>
+                    <button class="btn-nav-ghost">Login</button>
+                    <button class="btn-nav-primary">Get Started</button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <button class="mobile-menu-toggle" id="mobileToggle">
+            <span></span>
+            <span></span>
+        </button>
+        <div class="mobile-menu" id="mobileMenu">
+            <div class="mobile-menu-content">
+                <a href="#home" class="mobile-link">Home</a>
+                <a href="#why-marsmind" class="mobile-link">Challenges</a>
+                <a href="#solutions" class="mobile-link">Solutions</a>
+                <a href="#how-it-works" class="mobile-link">Process</a>
+                <a href="#features" class="mobile-link">Features</a>
+                
+                <div class="mobile-actions">
+                    <button class="btn-mobile-ghost">Login</button>
+                    <button class="btn-mobile-primary">Get Started</button>
+                </div>
+                <div class="mobile-lang-menu" aria-label="Language menu">
+                    <button class="lang-toggle" aria-haspopup="true" aria-expanded="false" title="Language">
+                        <i class="fas fa-globe" aria-hidden="true"></i>
+                    </button>
+                    <div class="lang-dropdown" role="menu">
+                        <a href="index.html" lang="en" role="menuitem">English</a>
+                        <a href="index-cn.html" lang="zh-CN" role="menuitem">中文</a>
+                        <a href="index-jp.html" lang="ja" role="menuitem">日本語</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <!-- Background Image -->
+        <div class="hero-background">
+            <img src="assets/images/hero-background.jpg" alt="Background" class="hero-bg-image">
+            <div class="hero-bg-overlay"></div>
+        </div>
+        
+        <div class="hero-container">
+            <div class="hero-main-content">
+                <div class="hero-left">
+                    <h1 class="hero-headline">
+                        <span class="line-1">Deliver Profit-Driving Customer Conversations</span>
+                        <span class="line-2">through <span class="gradient-text">AI Sales Assistant</span></span>
+                    </h1>
+                    
+                    <p class="hero-subtitle">
+                        AI sales assistant that works 24/7 to nurture leads and multiply your team's productivity. 
+                        Give customers the concierge experience they deserve.
+                    </p>
+                    
+                    <div class="hero-cta-group">
+                        <button class="btn-hero-primary">
+                            <span class="btn-text">Start free trial</span>
+                            <div class="btn-arrow-circle">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                                    <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Why Marsmind Section - Pain Points with Solutions -->
+    <section class="why-marsmind" id="why-marsmind">
+        <div class="section-container">
+            <div class="section-header">
+                <div class="section-label">Your Challenges</div>
+                <h2>Transform your business challenges<br>with <span class="gradient-text">AI-powered solutions</span></h2>
+                <p>Click on any challenge to see how Marsmind solves it</p>
+            </div>
+            
+            <div class="two-column-layout">
+                <!-- Left Column: Your Challenges -->
+                <div class="challenges-column">
+                    <h3 class="column-title">Your Challenges</h3>
+                    <div class="challenges-list">
+                        <!-- Support Cost Challenge -->
+                        <div class="challenge-card active" data-solution="support">
+                            <div class="challenge-icon">
+                                <i class="fas fa-dollar-sign"></i>
+                            </div>
+                            <div class="challenge-content">
+                                <h4>Support costs crushing margins</h4>
+                                <p>Can't afford 24/7 coverage or multilingual staff. Teams overwhelmed by repetitive questions while quality varies across shifts.</p>
+                            </div>
+                        </div>
+
+                        <!-- Knowledge Loss Challenge -->
+                        <div class="challenge-card" data-solution="knowledge">
+                            <div class="challenge-icon">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div class="challenge-content">
+                                <h4>Knowledge walks out the door</h4>
+                                <p>When senior employees leave, years of expertise and client relationships disappear. New hires struggle for months to get up to speed.</p>
+                            </div>
+                        </div>
+
+                        <!-- Information Chaos Challenge -->
+                        <div class="challenge-card" data-solution="data">
+                            <div class="challenge-icon">
+                                <i class="fas fa-puzzle-piece"></i>
+                            </div>
+                            <div class="challenge-content">
+                                <h4>Information scattered everywhere</h4>
+                                <p>Customer data fragmented across WhatsApp, emails, and computers. Critical details get lost, follow-ups missed.</p>
+                            </div>
+                        </div>
+
+                        <!-- Process Inefficiency Challenge -->
+                        <div class="challenge-card" data-solution="process">
+                            <div class="challenge-icon">
+                                <i class="fas fa-cogs"></i>
+                            </div>
+                            <div class="challenge-content">
+                                <h4>Manual processes slowing growth</h4>
+                                <p>Complex workflows require constant manual oversight. Important tasks fall through cracks, responses delayed.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: Marsmind Solutions -->
+                <div class="solutions-column">
+                    <h3 class="column-title">Marsmind Solutions</h3>
+                    
+                    <!-- Support Cost Solution -->
+                    <div class="solution-card active" id="support-solution">
+                        <div class="solution-header">
+                            <div class="solution-icon">
+                                <i class="fas fa-headset"></i>
+                            </div>
+                            <h4>Intelligent Support Automation</h4>
+                        </div>
+                        <div class="solution-content">
+                            <div class="solution-points">
+                                <div class="solution-point">
+                                    <i class="fas fa-check-circle"></i>
+                                    <div>
+                                        <strong>24/7 Multilingual Support</strong>
+                                        <p>Always available in every language - no overtime or night shift costs</p>
+                                    </div>
+                                </div>
+                                <div class="solution-point">
+                                    <i class="fas fa-check-circle"></i>
+                                    <div>
+                                        <strong>Self-Learning System</strong>
+                                        <p>Automatically learns from your best  sales to handle common questions perfectly</p>
+                                    </div>
+                                </div>
+                                <div class="solution-point">
+                                    <i class="fas fa-check-circle"></i>
+                                    <div>
+                                        <strong>Smart Escalation</strong>
+                                        <p>Complex issues instantly routed to the right human expert</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Knowledge Retention Solution -->
+                    <div class="solution-card" id="knowledge-solution">
+                        <div class="solution-header">
+                            <div class="solution-icon">
+                                <i class="fas fa-brain"></i>
+                            </div>
+                            <h4>Knowledge Preservation System</h4>
+                        </div>
+                        <div class="solution-content">
+                            <div class="solution-points">
+                                <div class="solution-point">
+                                    <i class="fas fa-check-circle"></i>
+                                    <div>
+                                        <strong>Instant Information Access</strong>
+                                        <p>All customer data, contracts, and quotes centralized in one searchable location</p>
+                                    </div>
+                                </div>
+                                <div class="solution-point">
+                                    <i class="fas fa-check-circle"></i>
+                                    <div>
+                                        <strong>Seamless Handoffs</strong>
+                                        <p>Automatically list all clients, projects, and pending tasks when employees transition</p>
+                                    </div>
+                                </div>
+                                <div class="solution-point">
+                                    <i class="fas fa-check-circle"></i>
+                                    <div>
+                                        <strong>Expertise Sharing</strong>
+                                        <p>Capture best practices and share them across the entire team</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- Data Management Solution -->
+                    <div class="solution-card" id="data-solution">
+                        <div class="solution-header">
+                            <div class="solution-icon">
+                                <i class="fas fa-database"></i>
+                            </div>
+                            <h4>Unified Data Intelligence</h4>
+                        </div>
+                        <div class="solution-content">
+                            <div class="solution-points">
+                                <div class="solution-point">
+                                    <i class="fas fa-check-circle"></i>
+                                    <div>
+                                        <strong>Unified Data Hub</strong>
+                                        <p>Consolidate information from WhatsApp, email, and all other sources automatically</p>
+                                    </div>
+                                </div>
+                                <div class="solution-point">
+                                    <i class="fas fa-check-circle"></i>
+                                    <div>
+                                        <strong>Intelligent Insights</strong>
+                                        <p>Analyze customer feedback to identify trends and opportunities</p>
+                                    </div>
+                                </div>
+                                <div class="solution-point">
+                                    <i class="fas fa-check-circle"></i>
+                                    <div>
+                                        <strong>Proactive Alerts</strong>
+                                        <p>Never miss a follow-up with intelligent reminders at the right time</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- Process Automation Solution -->
+                    <div class="solution-card" id="process-solution">
+                        <div class="solution-header">
+                            <div class="solution-icon">
+                                <i class="fas fa-sync-alt"></i>
+                            </div>
+                            <h4>Workflow Automation Engine</h4>
+                        </div>
+                        <div class="solution-content">
+                            <div class="solution-points">
+                                <div class="solution-point">
+                                    <i class="fas fa-check-circle"></i>
+                                    <div>
+                                        <strong>Workflow Automation</strong>
+                                        <p>Track every conversation and automatically trigger next steps</p>
+                                    </div>
+                                </div>
+                                <div class="solution-point">
+                                    <i class="fas fa-check-circle"></i>
+                                    <div>
+                                        <strong>Smart Reminders</strong>
+                                        <p>Automatic notifications for sales and customers at critical moments</p>
+                                    </div>
+                                </div>
+                                <div class="solution-point">
+                                    <i class="fas fa-check-circle"></i>
+                                    <div>
+                                        <strong>Report Generation</strong>
+                                        <p>Transform all interactions into actionable business intelligence</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                    
+                    <!-- Single Solution Actions Button Container -->
+                    <div class="solution-actions" id="solution-actions-container">
+                        <a href="#case-study" class="btn-case-pill active" data-solution="support" style="display: inline-flex;">
+                            <span class="btn-label">View case study</span>
+                            <span class="btn-arrow-circle"><i class="fas fa-arrow-right"></i></span>
+                        </a>
+                        <a href="#case-study" class="btn-case-pill" data-solution="knowledge" style="display: none;">
+                            <span class="btn-label">View case study</span>
+                            <span class="btn-arrow-circle"><i class="fas fa-arrow-right"></i></span>
+                        </a>
+                        <a href="#case-study" class="btn-case-pill" data-solution="data" style="display: none;">
+                            <span class="btn-label">View case study</span>
+                            <span class="btn-arrow-circle"><i class="fas fa-arrow-right"></i></span>
+                        </a>
+                        <a href="#case-study" class="btn-case-pill" data-solution="process" style="display: none;">
+                            <span class="btn-label">View case study</span>
+                            <span class="btn-arrow-circle"><i class="fas fa-arrow-right"></i></span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Solutions Section -->
+    <section class="solutions" id="solutions">
+        <div class="section-container">
+            <div class="section-header">
+                <div class="section-label">Core Solutions</div>
+                <h2>Work <span class="gradient-text">smarter</span>, not harder. Close more deals.</h2>
+                <p>Your AI sales assistant that handles the groundwork for your sales team, multiplying your productivity.</p>
+            </div>
+            
+            <div class="two-column-grid">
+                <div class="grid-card feature-card-large">
+                    <div class="solution-icon-large">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>AI Customer Service</h3>
+                    <p class="lead-text">24/7 intelligent support that learns and improves</p>
+                    <div class="feature-stats">
+                        <div class="mini-stat">
+                            <span class="mini-value">80%</span>
+                            <span class="mini-label">Query Resolution</span>
+                        </div>
+                        <div class="mini-stat">
+                            <span class="mini-value">60%</span>
+                            <span class="mini-label">Cost Reduction</span>
+                        </div>
+                    </div>
+
+                </div>
+                
+                <div class="grid-card feature-card-large">
+                    <div class="solution-icon-large">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Sales Intelligence</h3>
+                    <p class="lead-text">Boost conversions with AI-powered insights</p>
+                    <div class="feature-stats">
+                        <div class="mini-stat">
+                            <span class="mini-value">45%</span>
+                            <span class="mini-label">More Conversions</span>
+                        </div>
+                        <div class="mini-stat">
+                            <span class="mini-value">3x</span>
+                            <span class="mini-label">Faster Follow-ups</span>
+                        </div>
+                    </div>
+
+                    <div class="break-element rounded-corner"></div>
+                </div>
+                
+                <div class="grid-card feature-card-large">
+                    <div class="solution-icon-large">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>Knowledge Management</h3>
+                    <p class="lead-text">Never lose expertise when employees leave</p>
+                    <div class="feature-stats">
+                        <div class="mini-stat">
+                            <span class="mini-value">100%</span>
+                            <span class="mini-label">Knowledge Retained</span>
+                        </div>
+                        <div class="mini-stat">
+                            <span class="mini-value">5x</span>
+                            <span class="mini-label">Faster Onboarding</span>
+                        </div>
+                    </div>
+
+                    <div class="break-element organic-shape"></div>
+                </div>
+                
+                <div class="grid-card feature-card-large">
+                    <div class="solution-icon-large">
+                        <i class="fas fa-sync-alt"></i>
+                    </div>
+                    <h3>Process Automation</h3>
+                    <p class="lead-text">Automate workflows and focus on growth</p>
+                    <div class="feature-stats">
+                        <div class="mini-stat">
+                            <span class="mini-value">70%</span>
+                            <span class="mini-label">Time Saved</span>
+                        </div>
+                        <div class="mini-stat">
+                            <span class="mini-value">Zero</span>
+                            <span class="mini-label">Manual Errors</span>
+                        </div>
+                    </div>
+
+                    <div class="break-element circle-cutout"></div>
+                </div>
+            </div>
+            <div class="solutions-footnote">
+                *Longitudinal comparative study examining user data across 3-month baseline and post-adoption periods for MarsMind platform users
+            </div>
+        </div>
+    </section>
+
+    <!-- Customer Success Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="section-container">
+            <div class="section-header">
+                <div class="section-label">Success Stories</div>
+                <h2>Real results from <span class="gradient-text">real companies</span></h2>
+                <p>See how AI sales assistants boost pipeline and conversions</p>
+            </div>
+            
+            <div class="two-column-grid">
+                <div class="grid-card testimonial-large">
+                    <div class="quote-icon">
+                        <i class="fas fa-quote-left"></i>
+                    </div>
+                    <p class="testimonial-text">"Marsmind transformed our customer service. Response time dropped from hours to seconds, and satisfaction scores jumped 45%."</p>
+                    <div class="author-section">
+                        <div class="author-avatar">SC</div>
+                        <div class="author-details">
+                            <h4>Sarah Chen</h4>
+                            <span>VP Customer Success, TechCorp</span>
+                        </div>
+                    </div>
+                    <div class="result-badge">45% Satisfaction Increase</div>
+                    <div class="break-element quote-tail"></div>
+                </div>
+                
+                <div class="grid-card testimonial-large">
+                    <div class="quote-icon">
+                        <i class="fas fa-quote-left"></i>
+                    </div>
+                    <p class="testimonial-text">"60% cost reduction while improving service quality. Our AI handles 80% of queries without human intervention."</p>
+                    <div class="author-section">
+                        <div class="author-avatar">MR</div>
+                        <div class="author-details">
+                            <h4>Michael Rodriguez</h4>
+                            <span>COO, GlobalRetail Inc.</span>
+                        </div>
+                    </div>
+                    <div class="result-badge">60% Cost Reduction</div>
+                    <div class="break-element geometric-break"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section class="call-to-action" id="call-to-action">
+        <div class="cta-background" id="cta-background"></div>
+        <div class="cta-container">
+            <div class="painting-wrapper">
+                <div class="white-block" id="painting-image"></div>
+                <h2 class="cta-title">Accelerate your sales cycle and never miss an opportunity.</h2>
+                <div class="cta-action-group">
+                    <button class="cta-pill-button">
+                        <span>Start free trial</span>
+                        <div class="cta-arrow-circle">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                                <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Platform Features Section -->
+    <section class="platform-features" id="features">
+        <div class="section-container">
+            <div class="section-header">
+                <div class="section-label">Platform Features</div>
+                <h2>Built for <span class="gradient-text">every enterprise</span> scale</h2>
+                <p>Powerful, original skills refined through countless real-world challenges</p>
+            </div>
+            
+            <div class="features-grid">
+                <!-- Row 1 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h3>Human-Like Dialogue</h3>
+                    <p>Engage customers with fluent, context-aware AI conversations across text, voice, and images</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>MarsMind GenAI<sup style="font-size: 0.5em; vertical-align: super;">™</sup></h3>
+                    <p>MarsMind GenAI Technology System, integrating multiple large language models with AI capabilities for intelligent dialogue, data insights, and continuous learning</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-book"></i>
+                    </div>
+                    <h3>Self-Audit Knowledge</h3>
+                    <p>Keep your knowledge base fresh and relevant with automated learning and easy manual updates</p>
+                </div>
+                
+                <!-- Row 2 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h3>Smart Group Chat Involvement</h3>
+                    <p>Actively analyze to respond in group chats, keeping you and customer on same page</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
+                    <h3>Chatbased Analytics & Dashboard</h3>
+                    <p>Unlock actionable business insights with auto-generated reports and smart feedback classifying</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Secure & Compliant Operations</h3>
+                    <p>Protect your data with end-to-end encryption and industry-standard security practices</p>
+                </div>
+                
+                <!-- Row 3 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-exchange-alt"></i>
+                    </div>
+                    <h3>Dynamic Collaboration</h3>
+                    <p>Switch smoothly between AI and human agents, ensuring service quality and flexibility</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-tachometer-alt"></i>
+                    </div>
+                    <h3>Real-time Analytics</h3>
+                    <p>Live dashboards, custom reports, predictive insights</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-plug"></i>
+                    </div>
+                    <h3>Easy Integration</h3>
+                    <p>Connect with 100+ tools via API or native integrations</p>
+                </div>
+            </div>
+            <div class="features-dashboard-image">
+                <img src="assets/images/dashboard-screenshot.jpg" alt="AI operations dashboard overview" loading="lazy">
+            </div>
+            <p class="features-dashboard-caption">Leverage analytics to enhance workflows, boost engagement, and make informed marketing decisions</p>
+        </div>
+    </section>
+
+    <!-- How It Works Section (moved below Features) -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="section-container">
+            <div class="section-header">
+                <div class="section-label">How It Works</div>
+                <h2>From setup to success in <span class="gradient-text">days</span></h2>
+                <p>Launch your AI sales assistant fast—and keep improving</p>
+            </div>
+            
+            <div class="process-flow-container">
+                <!-- Central Vertical Line -->
+                <div class="central-line"></div>
+                
+                <!-- Process Cards Grid -->
+                <div class="process-grid">
+                    <!-- Step 1 - Left -->
+                    <div class="process-card left">
+                        <div class="process-dot"></div>
+                        <div class="step-connector"></div>
+                        <div class="step-number-large">01</div>
+                        <h3>Train your AI Sales Assistant</h3>
+                        <p>Upload simple knowledge and let AI Sales Assistant learn your business</p>
+                        <div class="training-progress">
+                            <div class="progress-bar">
+                                <div class="progress-fill"></div>
+                            </div>
+                            <span class="progress-text">1-day training</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 2 - Right -->
+                    <div class="process-card right">
+                        <div class="process-dot"></div>
+                        <div class="step-connector"></div>
+                        <div class="step-number-large">02</div>
+                        <h3>Connect & Integrate</h3>
+                        <p>One click to connect your customer touchpoints and channels</p>
+                        <div class="integration-icons">
+                            <i class="fab fa-slack"></i>
+                            <i class="fab fa-microsoft"></i>
+                            <i class="fas fa-envelope"></i>
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 3 - Left -->
+                    <div class="process-card left">
+                        <div class="process-dot"></div>
+                        <div class="step-connector"></div>
+                        <div class="step-number-large">03</div>
+                        <h3>Deploy & Scale</h3>
+                        <p>Continuous improvement with real-time human-like dialogue 24/7</p>
+                        <div class="deploy-metrics">
+                            <span class="metric-badge">Live in 24h</span>
+                            <span class="metric-badge">No downtime</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 4 - Right -->
+                    <div class="process-card right">
+                        <div class="process-dot"></div>
+                        <div class="step-connector"></div>
+                        <div class="step-number-large">04</div>
+                        <h3>Optimize & Grow</h3>
+                        <p>Go live instantly and watch all your metrics improve in one dashboard</p>
+                        <div class="growth-chart">
+                            <i class="fas fa-chart-line"></i>
+                            <span class="growth-text">Continuous Growth</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- CTA Section -->
+    <section class="cta" id="cta">
+        <div class="container">
+            <div class="cta-card">
+                <div class="cta-grid">
+                    <!-- Left: Title + Button -->
+                    <div class="cta-content">
+                        <h2>Ready to Accelerate Your Business?</h2>
+                        
+                        <p class="cta-subtitle">See a 10x productivity increase with AI Sales Assistant</p>
+                        
+                        <div class="cta-benefits-grid">
+                            <div class="cta-benefit-card">
+                                <h4>Save Human Labor Cost</h4>
+                                <p>Replace expensive 24/7 support teams with AI sales assistant that never sleeps, never takes breaks, and scales infinitely at zero marginal cost.</p>
+                            </div>
+                            
+                            <div class="cta-benefit-card">
+                                <h4>Never Leave Customers Waiting Again</h4>
+                                <p>Stop losing users to customer frustration. Solve their problems instantly without waiting for human support.</p>
+                            </div>
+                            
+                            <div class="cta-benefit-card">
+                                <h4>Unlock Deep Customer Intelligence</h4>
+                                <p>Full visibility into every customer interaction with real-time analytics dashboard. Understand customer needs, track performance metrics, and continuously optimize your AI sales assistant's responses.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Right: Contact Form -->
+                    <div class="cta-form-wrapper">
+                        <div class="contact-card" role="form" aria-labelledby="contactTitle">
+                            <h2 id="contactTitle" class="form-title">Get a 15-day trial to boost your sales cycles with AI-powered sales assistant.</h2>
+                            <form id="contactForm" class="contact-form" novalidate>
+                                <div class="form-row">
+                                    <div class="form-group full">
+                                        <label for="email">Email <span class="required">*</span></label>
+                                        <input type="email" id="email" name="email" placeholder="Email" required>
+                                    </div>
+                                </div>
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="firstName">First name <span class="required">*</span></label>
+                                        <input type="text" id="firstName" name="firstName" placeholder="First name" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="lastName">Last name <span class="required">*</span></label>
+                                        <input type="text" id="lastName" name="lastName" placeholder="Last name" required>
+                                    </div>
+                                </div>
+                                <div class="form-row">
+                                    <div class="form-group full">
+                                        <label for="company">Company name <span class="required">*</span></label>
+                                        <input type="text" id="company" name="company" placeholder="Company name" required>
+                                    </div>
+                                </div>
+                                <div class="form-row">
+                                    <div class="form-group full">
+                                        <label for="monthlyTickets">Annually Support Customer Conversations <span class="required">*</span></label>
+                                        <select id="monthlyTickets" name="monthlyTickets" required>
+                                            <option value="" disabled selected>Please select</option>
+                                            <option value="less-9999">Less than 9,999</option>
+                                            <option value="10000-49999">10,000 - 49,999</option>
+                                            <option value="50000-249999">50,000 - 249,999</option>
+                                            <option value="250000+">250,000+</option>
+                                            <option value="not-sure">Not sure</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="form-actions">
+                                    <button type="submit" class="btn-contact btn-demo-submit" id="contactSubmit">
+                                        <span>Start a free trial</span>
+                                        <span class="arrow-circle">
+                                            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                            </svg>
+                                        </span>
+                                    </button>
+                                    <span class="form-status" id="contactStatus" aria-live="polite"></span>
+                                </div>
+                                <div class="form-footer">
+                                    <p>By clicking submit, you acknowledge our <a href="#privacy-policy">Privacy Policy</a> and agree to receive email communications from us. You can unsubscribe at any time.</p>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3 class="footer-logo">Marsmind</h3>
+                    <p>AI-powered business excellence through intelligent automation</p>
+                </div>
+                
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Marsmind. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+            <path d="M12 20V4M5 11L12 4L19 11" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="js/why-marsmind.js"></script>
+<script src="js/main.js"></script>
+<script src="js/accordion.js"></script>
+</body>
+</html>

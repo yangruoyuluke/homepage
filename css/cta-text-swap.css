@@ -1,0 +1,21 @@
+/* CTA Text Swap Styles - Swapping styles between cta-subtitle and form-title */
+
+/* Apply form-title's original style to cta-subtitle */
+.cta-subtitle {
+    font-family: var(--font-primary) !important;
+    font-weight: 300 !important;  /* Light weight */
+    font-size: 1.5rem !important;
+    line-height: 1.3 !important;
+    color: var(--text-primary) !important;
+    margin-bottom: var(--spacing-xl) !important;
+}
+
+/* Apply cta-subtitle's original style to form-title with black color */
+.contact-card .form-title {
+    font-family: var(--font-primary) !important;
+    font-size: 1.25rem !important;
+    color: #000000 !important;  /* Black color as requested */
+    line-height: 1.6 !important;
+    font-weight: 400 !important;  /* Regular weight */
+    margin: 0 0 20px 0 !important;
+}
